@@ -28095,33 +28095,33 @@
       "evaluatedDate": "2026-12-24"
     },
     {
-      "id": "2026-12-24:2548",
+      "id": "2026-12-24:4763",
       "rank": 1,
       "sourceDate": "2026-12-24",
-      "code": "2548",
-      "name": "華固",
+      "code": "4763",
+      "name": "材料*-KY",
       "market": "上市",
-      "close": 115,
-      "score": 84.9,
+      "close": 35,
+      "score": 85,
       "prediction": {
         "direction": "漲",
-        "probability": 59.1,
-        "learningAdjustment": -7
+        "probability": 56.9,
+        "learningAdjustment": -7.7
       },
       "metrics": {
-        "changePct": 4.07,
-        "intradayPct": 5.5,
+        "changePct": 4.63,
+        "intradayPct": 3.55,
         "closePosition": 100,
-        "averageGapPct": 13.73,
+        "averageGapPct": 7.3,
         "liquidityScore": 100,
         "valuationScore": 100,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.40700000000000003,
-        "intradayPct": 0.6875,
+        "changePct": 0.46299999999999997,
+        "intradayPct": 0.44375,
         "closePosition": 1,
-        "averageGapPct": 0.9153333333333333,
+        "averageGapPct": 0.48666666666666664,
         "liquidityScore": 1,
         "valuationScore": 1,
         "institutionRatio": 0,
@@ -28130,21 +28130,97 @@
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2851",
+      "rank": 2,
+      "sourceDate": "2026-12-24",
+      "code": "2851",
+      "name": "中再保",
+      "market": "上市",
+      "close": 46.1,
+      "score": 84.8,
+      "prediction": {
+        "direction": "漲",
+        "probability": 57.1,
+        "learningAdjustment": -7.6
+      },
+      "metrics": {
+        "changePct": 4.77,
+        "intradayPct": 4.06,
+        "closePosition": 100,
+        "averageGapPct": 7.48,
+        "liquidityScore": 100,
+        "valuationScore": 80,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.477,
+        "intradayPct": 0.5075,
+        "closePosition": 1,
+        "averageGapPct": 0.4986666666666667,
+        "liquidityScore": 1,
+        "valuationScore": 0.6,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2548",
+      "rank": 3,
+      "sourceDate": "2026-12-24",
+      "code": "2548",
+      "name": "華固",
+      "market": "上市",
+      "close": 117.5,
+      "score": 81.4,
+      "prediction": {
+        "direction": "漲",
+        "probability": 57.2,
+        "learningAdjustment": -6.2
+      },
+      "metrics": {
+        "changePct": 2.17,
+        "intradayPct": 5.38,
+        "closePosition": 100,
+        "averageGapPct": 15.16,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.217,
+        "intradayPct": 0.6725,
+        "closePosition": 1,
+        "averageGapPct": 1,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
       "id": "2026-12-24:8932",
-      "rank": 2,
+      "rank": 4,
       "sourceDate": "2026-12-24",
       "code": "8932",
       "name": "智通*",
       "market": "上櫃",
       "close": 28.75,
-      "score": 84.7,
+      "score": 81.3,
       "prediction": {
         "direction": "漲",
-        "probability": 60.4,
-        "learningAdjustment": -6.6
+        "probability": 56.5,
+        "learningAdjustment": -6.4
       },
       "metrics": {
         "changePct": 6.09,
@@ -28152,7 +28228,7 @@
         "closePosition": 88,
         "averageGapPct": 3.79,
         "liquidityScore": 100,
-        "valuationScore": 100,
+        "valuationScore": 50,
         "institutionRatio": 8.92
       },
       "features": {
@@ -28161,66 +28237,28 @@
         "closePosition": 0.76,
         "averageGapPct": 0.25266666666666665,
         "liquidityScore": 1,
-        "valuationScore": 1,
+        "valuationScore": 0,
         "institutionRatio": 0.4955555555555555,
         "overheat": 0.014999999999999977,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:9958",
-      "rank": 3,
-      "sourceDate": "2026-12-24",
-      "code": "9958",
-      "name": "世紀鋼",
-      "market": "上市",
-      "close": 64.4,
-      "score": 82.9,
-      "prediction": {
-        "direction": "漲",
-        "probability": 58.2,
-        "learningAdjustment": -6.5
-      },
-      "metrics": {
-        "changePct": 6.27,
-        "intradayPct": 4.72,
-        "closePosition": 69,
-        "averageGapPct": 9.8,
-        "liquidityScore": 100,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.627,
-        "intradayPct": 0.59,
-        "closePosition": 0.38,
-        "averageGapPct": 0.6533333333333334,
-        "liquidityScore": 1,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0.04499999999999993,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
       "id": "2026-12-24:5263",
-      "rank": 4,
+      "rank": 5,
       "sourceDate": "2026-12-24",
       "code": "5263",
       "name": "智崴",
       "market": "上櫃",
       "close": 92,
-      "score": 82.3,
+      "score": 79.8,
       "prediction": {
         "direction": "漲",
-        "probability": 60.3,
-        "learningAdjustment": -5.7
+        "probability": 57.4,
+        "learningAdjustment": -5.6
       },
       "metrics": {
         "changePct": 6.48,
@@ -28228,7 +28266,7 @@
         "closePosition": 100,
         "averageGapPct": 1.77,
         "liquidityScore": 74,
-        "valuationScore": 88,
+        "valuationScore": 50,
         "institutionRatio": 40.15
       },
       "features": {
@@ -28237,208 +28275,436 @@
         "closePosition": 1,
         "averageGapPct": 0.11800000000000001,
         "liquidityScore": 0.48,
-        "valuationScore": 0.76,
+        "valuationScore": 0,
         "institutionRatio": 1,
         "overheat": 0.08000000000000007,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3036",
-      "rank": 5,
-      "sourceDate": "2026-12-24",
-      "code": "3036",
-      "name": "文曄",
-      "market": "上市",
-      "close": 198,
-      "score": 82.2,
-      "prediction": {
-        "direction": "漲",
-        "probability": 58.2,
-        "learningAdjustment": -6.2
-      },
-      "metrics": {
-        "changePct": 3.39,
-        "intradayPct": 4.76,
-        "closePosition": 86,
-        "averageGapPct": 13.43,
-        "liquidityScore": 100,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.339,
-        "intradayPct": 0.595,
-        "closePosition": 0.72,
-        "averageGapPct": 0.8953333333333333,
-        "liquidityScore": 1,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2485",
+      "id": "2026-12-24:2388",
       "rank": 6,
       "sourceDate": "2026-12-24",
-      "code": "2485",
-      "name": "兆赫",
+      "code": "2388",
+      "name": "威盛",
       "market": "上市",
-      "close": 38,
-      "score": 79.9,
+      "close": 53.1,
+      "score": 79.2,
       "prediction": {
         "direction": "漲",
-        "probability": 56,
-        "learningAdjustment": -6
+        "probability": 51.7,
+        "learningAdjustment": -6.9
       },
       "metrics": {
-        "changePct": 4.4,
-        "intradayPct": 4.4,
-        "closePosition": 69,
-        "averageGapPct": 10.11,
+        "changePct": 6.84,
+        "intradayPct": 4.32,
+        "closePosition": 80,
+        "averageGapPct": 6.69,
         "liquidityScore": 100,
         "valuationScore": 68,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.44000000000000006,
-        "intradayPct": 0.55,
-        "closePosition": 0.38,
-        "averageGapPct": 0.6739999999999999,
+        "changePct": 0.6839999999999999,
+        "intradayPct": 0.54,
+        "closePosition": 0.6,
+        "averageGapPct": 0.446,
         "liquidityScore": 1,
         "valuationScore": 0.36,
         "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.16183333333333336,
+        "overheat": 0.13999999999999999,
+        "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:6122",
+      "id": "2026-12-24:6669",
       "rank": 7,
       "sourceDate": "2026-12-24",
-      "code": "6122",
-      "name": "擎邦",
-      "market": "上櫃",
-      "close": 58.2,
-      "score": 79.4,
+      "code": "6669",
+      "name": "緯穎",
+      "market": "上市",
+      "close": 1675,
+      "score": 79,
       "prediction": {
         "direction": "漲",
-        "probability": 56.9,
-        "learningAdjustment": -5.5
+        "probability": 51,
+        "learningAdjustment": -7
       },
       "metrics": {
-        "changePct": 5.24,
-        "intradayPct": 3.01,
-        "closePosition": 96,
-        "averageGapPct": 1.08,
-        "liquidityScore": 64,
-        "valuationScore": 100,
-        "institutionRatio": 26.85
+        "changePct": 8.41,
+        "intradayPct": 6.35,
+        "closePosition": 95,
+        "averageGapPct": 8.96,
+        "liquidityScore": 100,
+        "valuationScore": 77,
+        "institutionRatio": null
       },
       "features": {
-        "changePct": 0.524,
-        "intradayPct": 0.37625,
-        "closePosition": 0.92,
-        "averageGapPct": 0.07200000000000001,
-        "liquidityScore": 0.28,
+        "changePct": 0.841,
+        "intradayPct": 0.79375,
+        "closePosition": 0.9,
+        "averageGapPct": 0.5973333333333334,
+        "liquidityScore": 1,
+        "valuationScore": 0.54,
+        "institutionRatio": 0,
+        "overheat": 0.40166666666666667,
+        "peRisk": 0,
+        "pbRisk": 0.15125
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2105",
+      "rank": 8,
+      "sourceDate": "2026-12-24",
+      "code": "2105",
+      "name": "正新",
+      "market": "上市",
+      "close": 29.95,
+      "score": 78.2,
+      "prediction": {
+        "direction": "跌",
+        "probability": 49.6,
+        "learningAdjustment": -7.1
+      },
+      "metrics": {
+        "changePct": 8.12,
+        "intradayPct": 7.16,
+        "closePosition": 100,
+        "averageGapPct": 3.78,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.8119999999999999,
+        "intradayPct": 0.895,
+        "closePosition": 1,
+        "averageGapPct": 0.252,
+        "liquidityScore": 1,
         "valuationScore": 1,
-        "institutionRatio": 1,
+        "institutionRatio": 0,
+        "overheat": 0.3533333333333332,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:3702",
+      "rank": 9,
+      "sourceDate": "2026-12-24",
+      "code": "3702",
+      "name": "大聯大",
+      "market": "上市",
+      "close": 94.7,
+      "score": 78,
+      "prediction": {
+        "direction": "漲",
+        "probability": 52.4,
+        "learningAdjustment": -6.3
+      },
+      "metrics": {
+        "changePct": 8.23,
+        "intradayPct": 6.64,
+        "closePosition": 81,
+        "averageGapPct": 14.75,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.8230000000000001,
+        "intradayPct": 0.83,
+        "closePosition": 0.62,
+        "averageGapPct": 0.9833333333333333,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0.37166666666666676,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:3706",
+      "rank": 10,
+      "sourceDate": "2026-12-24",
+      "code": "3706",
+      "name": "神達",
+      "market": "上市",
+      "close": 75.1,
+      "score": 78,
+      "prediction": {
+        "direction": "跌",
+        "probability": 49.5,
+        "learningAdjustment": -7
+      },
+      "metrics": {
+        "changePct": 2.88,
+        "intradayPct": 2.88,
+        "closePosition": 100,
+        "averageGapPct": 18.6,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.288,
+        "intradayPct": 0.36,
+        "closePosition": 1,
+        "averageGapPct": 1,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3023",
-      "rank": 8,
+      "id": "2026-12-24:2382",
+      "rank": 11,
       "sourceDate": "2026-12-24",
-      "code": "3023",
-      "name": "信邦",
+      "code": "2382",
+      "name": "廣達",
       "market": "上市",
-      "close": 315,
-      "score": 78.7,
+      "close": 296,
+      "score": 77.9,
       "prediction": {
-        "direction": "漲",
-        "probability": 56.5,
-        "learningAdjustment": -5.4
+        "direction": "跌",
+        "probability": 49.4,
+        "learningAdjustment": -7
       },
       "metrics": {
-        "changePct": 3.96,
-        "intradayPct": 4.3,
-        "closePosition": 60,
-        "averageGapPct": 9.81,
+        "changePct": 2.25,
+        "intradayPct": 1.54,
+        "closePosition": 100,
+        "averageGapPct": 8.27,
         "liquidityScore": 100,
         "valuationScore": 82,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.396,
-        "intradayPct": 0.5375,
-        "closePosition": 0.2,
-        "averageGapPct": 0.654,
+        "changePct": 0.225,
+        "intradayPct": 0.1925,
+        "closePosition": 1,
+        "averageGapPct": 0.5513333333333333,
         "liquidityScore": 1,
         "valuationScore": 0.64,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0.03249999999999997
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6901",
-      "rank": 9,
-      "sourceDate": "2026-12-24",
-      "code": "6901",
-      "name": "鑽石投資",
-      "market": "上市",
-      "close": 14.35,
-      "score": 77.2,
-      "prediction": {
-        "direction": "漲",
-        "probability": 56.9,
-        "learningAdjustment": -4.7
-      },
-      "metrics": {
-        "changePct": 4.36,
-        "intradayPct": 4.36,
-        "closePosition": 54,
-        "averageGapPct": 9.88,
-        "liquidityScore": 91,
-        "valuationScore": 68,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.43600000000000005,
-        "intradayPct": 0.545,
-        "closePosition": 0.08,
-        "averageGapPct": 0.6586666666666667,
-        "liquidityScore": 0.82,
-        "valuationScore": 0.36,
         "institutionRatio": 0,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:4106",
+      "rank": 12,
+      "sourceDate": "2026-12-24",
+      "code": "4106",
+      "name": "雃博",
+      "market": "上市",
+      "close": 25.9,
+      "score": 77.7,
+      "prediction": {
+        "direction": "漲",
+        "probability": 60.5,
+        "learningAdjustment": -3.9
+      },
+      "metrics": {
+        "changePct": 4.23,
+        "intradayPct": 4.02,
+        "closePosition": 100,
+        "averageGapPct": 4.14,
+        "liquidityScore": 35,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.42300000000000004,
+        "intradayPct": 0.5025,
+        "closePosition": 1,
+        "averageGapPct": 0.27599999999999997,
+        "liquidityScore": -0.3,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6657",
+      "rank": 13,
+      "sourceDate": "2026-12-24",
+      "code": "6657",
+      "name": "華安",
+      "market": "上市",
+      "close": 34.45,
+      "score": 77.6,
+      "prediction": {
+        "direction": "漲",
+        "probability": 62.5,
+        "learningAdjustment": -3.2
+      },
+      "metrics": {
+        "changePct": 5.67,
+        "intradayPct": 6.99,
+        "closePosition": 73,
+        "averageGapPct": 9.68,
+        "liquidityScore": 47,
+        "valuationScore": 50,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.567,
+        "intradayPct": 0.87375,
+        "closePosition": 0.46,
+        "averageGapPct": 0.6453333333333333,
+        "liquidityScore": -0.06,
+        "valuationScore": 0,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0.15500000000000003
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:9802",
+      "rank": 14,
+      "sourceDate": "2026-12-24",
+      "code": "9802",
+      "name": "鈺齊-KY",
+      "market": "上市",
+      "close": 69,
+      "score": 77.4,
+      "prediction": {
+        "direction": "漲",
+        "probability": 50.4,
+        "learningAdjustment": -6.6
+      },
+      "metrics": {
+        "changePct": 6.48,
+        "intradayPct": 4.55,
+        "closePosition": 71,
+        "averageGapPct": 18.62,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.648,
+        "intradayPct": 0.56875,
+        "closePosition": 0.42,
+        "averageGapPct": 1,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0.08000000000000007,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6620",
+      "rank": 15,
+      "sourceDate": "2026-12-24",
+      "code": "6620",
+      "name": "漢達",
+      "market": "上櫃",
+      "close": 80.8,
+      "score": 77.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 46.3,
+        "learningAdjustment": -7.7
+      },
+      "metrics": {
+        "changePct": 5.76,
+        "intradayPct": 4.94,
+        "closePosition": 100,
+        "averageGapPct": 2.89,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": -0.29
+      },
+      "features": {
+        "changePct": 0.576,
+        "intradayPct": 0.6175,
+        "closePosition": 1,
+        "averageGapPct": 0.19266666666666668,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": -0.01611111111111111,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:8926",
+      "rank": 16,
+      "sourceDate": "2026-12-24",
+      "code": "8926",
+      "name": "台汽電",
+      "market": "上市",
+      "close": 57.6,
+      "score": 77.3,
+      "prediction": {
+        "direction": "漲",
+        "probability": 51.1,
+        "learningAdjustment": -6.3
+      },
+      "metrics": {
+        "changePct": 2.31,
+        "intradayPct": 2.31,
+        "closePosition": 87,
+        "averageGapPct": 14.1,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.231,
+        "intradayPct": 0.28875,
+        "closePosition": 0.74,
+        "averageGapPct": 0.94,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
       "id": "2026-12-24:3609",
-      "rank": 10,
+      "rank": 17,
       "sourceDate": "2026-12-24",
       "code": "3609",
       "name": "三一東林",
@@ -28472,455 +28738,189 @@
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:6782",
-      "rank": 11,
-      "sourceDate": "2026-12-24",
-      "code": "6782",
-      "name": "視陽",
-      "market": "上市",
-      "close": 359,
-      "score": 76.1,
-      "prediction": {
-        "direction": "跌",
-        "probability": 49.6,
-        "learningAdjustment": -6.3
-      },
-      "metrics": {
-        "changePct": 3.91,
-        "intradayPct": 3.46,
-        "closePosition": 76,
-        "averageGapPct": 7.63,
-        "liquidityScore": 100,
-        "valuationScore": 70,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.391,
-        "intradayPct": 0.4325,
-        "closePosition": 0.52,
-        "averageGapPct": 0.5086666666666667,
-        "liquidityScore": 1,
-        "valuationScore": 0.4,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0.08374999999999999
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2851",
-      "rank": 12,
-      "sourceDate": "2026-12-24",
-      "code": "2851",
-      "name": "中再保",
-      "market": "上市",
-      "close": 44,
-      "score": 75.8,
-      "prediction": {
-        "direction": "跌",
-        "probability": 45.1,
-        "learningAdjustment": -7.4
-      },
-      "metrics": {
-        "changePct": 3.65,
-        "intradayPct": 2.56,
-        "closePosition": 100,
-        "averageGapPct": 3.02,
-        "liquidityScore": 100,
-        "valuationScore": 80,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.365,
-        "intradayPct": 0.32,
-        "closePosition": 1,
-        "averageGapPct": 0.20133333333333334,
-        "liquidityScore": 1,
-        "valuationScore": 0.6,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6620",
-      "rank": 13,
-      "sourceDate": "2026-12-24",
-      "code": "6620",
-      "name": "漢達",
-      "market": "上櫃",
-      "close": 80.8,
-      "score": 75.8,
-      "prediction": {
-        "direction": "跌",
-        "probability": 43.9,
-        "learningAdjustment": -7.8
-      },
-      "metrics": {
-        "changePct": 5.76,
-        "intradayPct": 4.94,
-        "closePosition": 100,
-        "averageGapPct": 2.89,
-        "liquidityScore": 100,
-        "valuationScore": 28,
-        "institutionRatio": -0.29
-      },
-      "features": {
-        "changePct": 0.576,
-        "intradayPct": 0.6175,
-        "closePosition": 1,
-        "averageGapPct": 0.19266666666666668,
-        "liquidityScore": 1,
-        "valuationScore": -0.44,
-        "institutionRatio": -0.01611111111111111,
-        "overheat": 0,
-        "peRisk": 0.169,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:9802",
-      "rank": 14,
-      "sourceDate": "2026-12-24",
-      "code": "9802",
-      "name": "鈺齊-KY",
-      "market": "上市",
-      "close": 64.8,
-      "score": 75.6,
-      "prediction": {
-        "direction": "漲",
-        "probability": 50.3,
-        "learningAdjustment": -5.9
-      },
-      "metrics": {
-        "changePct": 8.36,
-        "intradayPct": 5.02,
-        "closePosition": 78,
-        "averageGapPct": 12.64,
-        "liquidityScore": 90,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.836,
-        "intradayPct": 0.6275,
-        "closePosition": 0.56,
-        "averageGapPct": 0.8426666666666667,
-        "liquidityScore": 0.8,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0.39333333333333326,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6467",
-      "rank": 15,
-      "sourceDate": "2026-12-24",
-      "code": "6467",
-      "name": "泰合",
-      "market": "上市",
-      "close": 225,
-      "score": 75.4,
-      "prediction": {
-        "direction": "跌",
-        "probability": 44.7,
-        "learningAdjustment": -7.4
-      },
-      "metrics": {
-        "changePct": 7.14,
-        "intradayPct": 6.64,
-        "closePosition": 82,
-        "averageGapPct": 8.24,
-        "liquidityScore": 100,
-        "valuationScore": 30,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.714,
-        "intradayPct": 0.83,
-        "closePosition": 0.64,
-        "averageGapPct": 0.5493333333333333,
-        "liquidityScore": 1,
-        "valuationScore": -0.4,
-        "institutionRatio": 0,
-        "overheat": 0.18999999999999995,
-        "peRisk": 0,
-        "pbRisk": 1
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6409",
-      "rank": 16,
-      "sourceDate": "2026-12-24",
-      "code": "6409",
-      "name": "旭隼",
-      "market": "上市",
-      "close": 808,
-      "score": 75.1,
-      "prediction": {
-        "direction": "跌",
-        "probability": 48.3,
-        "learningAdjustment": -6.3
-      },
-      "metrics": {
-        "changePct": 2.8,
-        "intradayPct": 5.21,
-        "closePosition": 87,
-        "averageGapPct": 8.97,
-        "liquidityScore": 100,
-        "valuationScore": 42,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.27999999999999997,
-        "intradayPct": 0.65125,
-        "closePosition": 0.74,
-        "averageGapPct": 0.5980000000000001,
-        "liquidityScore": 1,
-        "valuationScore": -0.16,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0.50875
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3702",
-      "rank": 17,
-      "sourceDate": "2026-12-24",
-      "code": "3702",
-      "name": "大聯大",
-      "market": "上市",
-      "close": 87.5,
-      "score": 74.3,
-      "prediction": {
-        "direction": "跌",
-        "probability": 49.7,
-        "learningAdjustment": -5.6
-      },
-      "metrics": {
-        "changePct": 2.1,
-        "intradayPct": 2.34,
-        "closePosition": 74,
-        "averageGapPct": 6.96,
-        "liquidityScore": 100,
-        "valuationScore": 80,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.21000000000000002,
-        "intradayPct": 0.2925,
-        "closePosition": 0.48,
-        "averageGapPct": 0.464,
-        "liquidityScore": 1,
-        "valuationScore": 0.6,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2382",
+      "id": "2026-12-24:2464",
       "rank": 18,
       "sourceDate": "2026-12-24",
-      "code": "2382",
-      "name": "廣達",
+      "code": "2464",
+      "name": "盟立",
       "market": "上市",
-      "close": 289.5,
-      "score": 74.2,
+      "close": 188.5,
+      "score": 76.7,
       "prediction": {
         "direction": "跌",
-        "probability": 46.1,
-        "learningAdjustment": -6.5
+        "probability": 44.9,
+        "learningAdjustment": -7.9
       },
       "metrics": {
-        "changePct": 1.05,
-        "intradayPct": 1.4,
-        "closePosition": 100,
-        "averageGapPct": 6.41,
+        "changePct": 7.1,
+        "intradayPct": 3.01,
+        "closePosition": 87,
+        "averageGapPct": 7.49,
         "liquidityScore": 100,
-        "valuationScore": 82,
+        "valuationScore": 28,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.10500000000000001,
-        "intradayPct": 0.175,
-        "closePosition": 1,
-        "averageGapPct": 0.42733333333333334,
+        "changePct": 0.71,
+        "intradayPct": 0.37625,
+        "closePosition": 0.74,
+        "averageGapPct": 0.49933333333333335,
         "liquidityScore": 1,
-        "valuationScore": 0.64,
+        "valuationScore": -0.44,
         "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
+        "overheat": 0.18333333333333326,
+        "peRisk": 0.4466666666666666,
+        "pbRisk": 0.17625000000000002
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:2323",
+      "id": "2026-12-24:6205",
       "rank": 19,
       "sourceDate": "2026-12-24",
-      "code": "2323",
-      "name": "中環",
+      "code": "6205",
+      "name": "詮欣",
       "market": "上市",
-      "close": 11.3,
-      "score": 74.1,
+      "close": 59.9,
+      "score": 76.1,
       "prediction": {
-        "direction": "跌",
-        "probability": 46.6,
-        "learningAdjustment": -6.3
+        "direction": "漲",
+        "probability": 55.3,
+        "learningAdjustment": -4.7
       },
       "metrics": {
-        "changePct": 9.18,
-        "intradayPct": 9.71,
-        "closePosition": 95,
-        "averageGapPct": 6,
-        "liquidityScore": 100,
-        "valuationScore": 68,
+        "changePct": 5.27,
+        "intradayPct": 2.04,
+        "closePosition": 73,
+        "averageGapPct": 8.89,
+        "liquidityScore": 58,
+        "valuationScore": 88,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.9179999999999999,
-        "intradayPct": 1,
-        "closePosition": 0.9,
-        "averageGapPct": 0.4,
-        "liquidityScore": 1,
-        "valuationScore": 0.36,
-        "institutionRatio": 0,
-        "overheat": 0.5299999999999999,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3706",
-      "rank": 20,
-      "sourceDate": "2026-12-24",
-      "code": "3706",
-      "name": "神達",
-      "market": "上市",
-      "close": 73,
-      "score": 73.6,
-      "prediction": {
-        "direction": "跌",
-        "probability": 45.1,
-        "learningAdjustment": -6.6
-      },
-      "metrics": {
-        "changePct": 0.97,
-        "intradayPct": 1.11,
-        "closePosition": 100,
-        "averageGapPct": 16.56,
-        "liquidityScore": 100,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.097,
-        "intradayPct": 0.13875,
-        "closePosition": 1,
-        "averageGapPct": 1,
-        "liquidityScore": 1,
-        "valuationScore": 1,
+        "changePct": 0.5269999999999999,
+        "intradayPct": 0.255,
+        "closePosition": 0.46,
+        "averageGapPct": 0.5926666666666667,
+        "liquidityScore": 0.16,
+        "valuationScore": 0.76,
         "institutionRatio": 0,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3680",
-      "rank": 21,
+      "id": "2026-12-24:6122",
+      "rank": 20,
       "sourceDate": "2026-12-24",
-      "code": "3680",
-      "name": "家登",
+      "code": "6122",
+      "name": "擎邦",
       "market": "上櫃",
-      "close": 380,
-      "score": 73.5,
+      "close": 58.2,
+      "score": 76,
       "prediction": {
-        "direction": "跌",
-        "probability": 42.7,
-        "learningAdjustment": -7.2
+        "direction": "漲",
+        "probability": 52.9,
+        "learningAdjustment": -5.4
       },
       "metrics": {
-        "changePct": 4.97,
-        "intradayPct": 1.33,
-        "closePosition": 87,
-        "averageGapPct": 0.81,
-        "liquidityScore": 100,
-        "valuationScore": 70,
-        "institutionRatio": 18.4
+        "changePct": 5.24,
+        "intradayPct": 3.01,
+        "closePosition": 96,
+        "averageGapPct": 1.08,
+        "liquidityScore": 64,
+        "valuationScore": 50,
+        "institutionRatio": 26.85
       },
       "features": {
-        "changePct": 0.497,
-        "intradayPct": 0.16625,
-        "closePosition": 0.74,
-        "averageGapPct": 0.054000000000000006,
-        "liquidityScore": 1,
-        "valuationScore": 0.4,
+        "changePct": 0.524,
+        "intradayPct": 0.37625,
+        "closePosition": 0.92,
+        "averageGapPct": 0.07200000000000001,
+        "liquidityScore": 0.28,
+        "valuationScore": 0,
         "institutionRatio": 1,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:4536",
-      "rank": 22,
+      "id": "2026-12-24:3036",
+      "rank": 21,
       "sourceDate": "2026-12-24",
-      "code": "4536",
-      "name": "拓凱",
+      "code": "3036",
+      "name": "文曄",
       "market": "上市",
-      "close": 143.5,
-      "score": 73.2,
+      "close": 214.5,
+      "score": 75.9,
       "prediction": {
-        "direction": "漲",
-        "probability": 57.2,
-        "learningAdjustment": -3.1
+        "direction": "跌",
+        "probability": 46.5,
+        "learningAdjustment": -7.1
       },
       "metrics": {
-        "changePct": 1.77,
-        "intradayPct": 1.77,
+        "changePct": 8.33,
+        "intradayPct": 6.72,
         "closePosition": 100,
-        "averageGapPct": 6.55,
-        "liquidityScore": 31,
+        "averageGapPct": 21.34,
+        "liquidityScore": 100,
         "valuationScore": 100,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.177,
-        "intradayPct": 0.22125,
+        "changePct": 0.833,
+        "intradayPct": 0.84,
         "closePosition": 1,
-        "averageGapPct": 0.43666666666666665,
-        "liquidityScore": -0.38,
+        "averageGapPct": 1,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0.38833333333333336,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:9958",
+      "rank": 22,
+      "sourceDate": "2026-12-24",
+      "code": "9958",
+      "name": "世紀鋼",
+      "market": "上市",
+      "close": 64.6,
+      "score": 75.9,
+      "prediction": {
+        "direction": "漲",
+        "probability": 50,
+        "learningAdjustment": -6.1
+      },
+      "metrics": {
+        "changePct": 0.31,
+        "intradayPct": 2.22,
+        "closePosition": 100,
+        "averageGapPct": 9.53,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.031,
+        "intradayPct": 0.2775,
+        "closePosition": 1,
+        "averageGapPct": 0.6353333333333333,
+        "liquidityScore": 1,
         "valuationScore": 1,
         "institutionRatio": 0,
         "overheat": 0,
@@ -28928,21 +28928,439 @@
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6504",
+      "rank": 23,
+      "sourceDate": "2026-12-24",
+      "code": "6504",
+      "name": "南六",
+      "market": "上市",
+      "close": 41,
+      "score": 75.8,
+      "prediction": {
+        "direction": "漲",
+        "probability": 62.6,
+        "learningAdjustment": -2.5
+      },
+      "metrics": {
+        "changePct": 5.4,
+        "intradayPct": 5.13,
+        "closePosition": 55,
+        "averageGapPct": 10.13,
+        "liquidityScore": 45,
+        "valuationScore": 68,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.54,
+        "intradayPct": 0.64125,
+        "closePosition": 0.1,
+        "averageGapPct": 0.6753333333333333,
+        "liquidityScore": -0.1,
+        "valuationScore": 0.36,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:4164",
+      "rank": 24,
+      "sourceDate": "2026-12-24",
+      "code": "4164",
+      "name": "承業醫",
+      "market": "上市",
+      "close": 25.4,
+      "score": 75.7,
+      "prediction": {
+        "direction": "漲",
+        "probability": 57.6,
+        "learningAdjustment": -3.9
+      },
+      "metrics": {
+        "changePct": 3.89,
+        "intradayPct": 1.8,
+        "closePosition": 82,
+        "averageGapPct": 10.82,
+        "liquidityScore": 45,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.389,
+        "intradayPct": 0.225,
+        "closePosition": 0.64,
+        "averageGapPct": 0.7213333333333334,
+        "liquidityScore": -0.1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6215",
+      "rank": 25,
+      "sourceDate": "2026-12-24",
+      "code": "6215",
+      "name": "和椿",
+      "market": "上市",
+      "close": 86,
+      "score": 75.5,
+      "prediction": {
+        "direction": "跌",
+        "probability": 45.7,
+        "learningAdjustment": -7.2
+      },
+      "metrics": {
+        "changePct": 4.5,
+        "intradayPct": 1.18,
+        "closePosition": 81,
+        "averageGapPct": 11.69,
+        "liquidityScore": 100,
+        "valuationScore": 70,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.45,
+        "intradayPct": 0.1475,
+        "closePosition": 0.62,
+        "averageGapPct": 0.7793333333333333,
+        "liquidityScore": 1,
+        "valuationScore": 0.4,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0.003750000000000031
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:1732",
+      "rank": 26,
+      "sourceDate": "2026-12-24",
+      "code": "1732",
+      "name": "毛寶",
+      "market": "上市",
+      "close": 24.9,
+      "score": 75.4,
+      "prediction": {
+        "direction": "漲",
+        "probability": 57.8,
+        "learningAdjustment": -3.7
+      },
+      "metrics": {
+        "changePct": 8.26,
+        "intradayPct": 6.41,
+        "closePosition": 79,
+        "averageGapPct": 10.23,
+        "liquidityScore": 55,
+        "valuationScore": 88,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.826,
+        "intradayPct": 0.80125,
+        "closePosition": 0.58,
+        "averageGapPct": 0.682,
+        "liquidityScore": 0.1,
+        "valuationScore": 0.76,
+        "institutionRatio": 0,
+        "overheat": 0.37666666666666665,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2254",
+      "rank": 27,
+      "sourceDate": "2026-12-24",
+      "code": "2254",
+      "name": "巨鎧精密-創",
+      "market": "上市",
+      "close": 141,
+      "score": 75.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 43.8,
+        "learningAdjustment": -7.6
+      },
+      "metrics": {
+        "changePct": 2.92,
+        "intradayPct": 2.92,
+        "closePosition": 100,
+        "averageGapPct": 12.5,
+        "liquidityScore": 100,
+        "valuationScore": 30,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.292,
+        "intradayPct": 0.365,
+        "closePosition": 1,
+        "averageGapPct": 0.8333333333333334,
+        "liquidityScore": 1,
+        "valuationScore": -0.4,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0.7649999999999999
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6753",
+      "rank": 28,
+      "sourceDate": "2026-12-24",
+      "code": "6753",
+      "name": "龍德造船",
+      "market": "上市",
+      "close": 127,
+      "score": 75,
+      "prediction": {
+        "direction": "跌",
+        "probability": 44,
+        "learningAdjustment": -7.4
+      },
+      "metrics": {
+        "changePct": 4.1,
+        "intradayPct": 1.2,
+        "closePosition": 91,
+        "averageGapPct": 12.78,
+        "liquidityScore": 100,
+        "valuationScore": 70,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.41,
+        "intradayPct": 0.15,
+        "closePosition": 0.82,
+        "averageGapPct": 0.852,
+        "liquidityScore": 1,
+        "valuationScore": 0.4,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:8249",
+      "rank": 29,
+      "sourceDate": "2026-12-24",
+      "code": "8249",
+      "name": "菱光",
+      "market": "上市",
+      "close": 32.75,
+      "score": 75,
+      "prediction": {
+        "direction": "漲",
+        "probability": 55.4,
+        "learningAdjustment": -4.3
+      },
+      "metrics": {
+        "changePct": 8.26,
+        "intradayPct": 5.82,
+        "closePosition": 81,
+        "averageGapPct": 8.66,
+        "liquidityScore": 61,
+        "valuationScore": 80,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.826,
+        "intradayPct": 0.7275,
+        "closePosition": 0.62,
+        "averageGapPct": 0.5773333333333334,
+        "liquidityScore": 0.22,
+        "valuationScore": 0.6,
+        "institutionRatio": 0,
+        "overheat": 0.37666666666666665,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:7710",
+      "rank": 30,
+      "sourceDate": "2026-12-24",
+      "code": "7710",
+      "name": "東擎科技",
+      "market": "上市",
+      "close": 139,
+      "score": 74.8,
+      "prediction": {
+        "direction": "跌",
+        "probability": 44.7,
+        "learningAdjustment": -7.1
+      },
+      "metrics": {
+        "changePct": 6.11,
+        "intradayPct": 6.51,
+        "closePosition": 86,
+        "averageGapPct": 21.02,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.611,
+        "intradayPct": 0.81375,
+        "closePosition": 0.72,
+        "averageGapPct": 1,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": 0,
+        "overheat": 0.018333333333333385,
+        "peRisk": 0,
+        "pbRisk": 0.3425
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2317",
+      "rank": 31,
+      "sourceDate": "2026-12-24",
+      "code": "2317",
+      "name": "鴻海",
+      "market": "上市",
+      "close": 225,
+      "score": 74.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 44.2,
+        "learningAdjustment": -7.2
+      },
+      "metrics": {
+        "changePct": 2.51,
+        "intradayPct": 1.81,
+        "closePosition": 100,
+        "averageGapPct": 3.04,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.251,
+        "intradayPct": 0.22625,
+        "closePosition": 1,
+        "averageGapPct": 0.20266666666666666,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:3715",
+      "rank": 32,
+      "sourceDate": "2026-12-24",
+      "code": "3715",
+      "name": "定穎投控",
+      "market": "上市",
+      "close": 159.5,
+      "score": 74.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 42.5,
+        "learningAdjustment": -7.6
+      },
+      "metrics": {
+        "changePct": 5.28,
+        "intradayPct": 2.9,
+        "closePosition": 92,
+        "averageGapPct": 1.92,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.528,
+        "intradayPct": 0.3625,
+        "closePosition": 0.84,
+        "averageGapPct": 0.128,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0.03749999999999998
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:1760",
+      "rank": 33,
+      "sourceDate": "2026-12-24",
+      "code": "1760",
+      "name": "寶齡富錦",
+      "market": "上市",
+      "close": 53.1,
+      "score": 74.3,
+      "prediction": {
+        "direction": "漲",
+        "probability": 52.5,
+        "learningAdjustment": -4.8
+      },
+      "metrics": {
+        "changePct": 8.81,
+        "intradayPct": 7.93,
+        "closePosition": 89,
+        "averageGapPct": 12.48,
+        "liquidityScore": 75,
+        "valuationScore": 80,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.881,
+        "intradayPct": 0.99125,
+        "closePosition": 0.78,
+        "averageGapPct": 0.8320000000000001,
+        "liquidityScore": 0.5,
+        "valuationScore": 0.6,
+        "institutionRatio": 0,
+        "overheat": 0.46833333333333343,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
       "id": "2026-12-24:7856",
-      "rank": 23,
+      "rank": 34,
       "sourceDate": "2026-12-24",
       "code": "7856",
       "name": "漢測",
       "market": "上櫃",
       "close": 1485,
-      "score": 73.2,
+      "score": 73.6,
       "prediction": {
         "direction": "跌",
-        "probability": 36.5,
-        "learningAdjustment": -8
+        "probability": 40.5,
+        "learningAdjustment": -7.9
       },
       "metrics": {
         "changePct": 6.45,
@@ -28950,7 +29368,7 @@
         "closePosition": 95,
         "averageGapPct": 3.19,
         "liquidityScore": 100,
-        "valuationScore": 46,
+        "valuationScore": 50,
         "institutionRatio": -2.69
       },
       "features": {
@@ -28959,170 +29377,474 @@
         "closePosition": 0.9,
         "averageGapPct": 0.21266666666666667,
         "liquidityScore": 1,
-        "valuationScore": -0.08,
+        "valuationScore": 0,
         "institutionRatio": -0.14944444444444444,
         "overheat": 0.07500000000000002,
-        "peRisk": 1,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6465",
-      "rank": 24,
-      "sourceDate": "2026-12-24",
-      "code": "6465",
-      "name": "威潤",
-      "market": "上櫃",
-      "close": 40.65,
-      "score": 73.1,
-      "prediction": {
-        "direction": "漲",
-        "probability": 58.4,
-        "learningAdjustment": -2.7
-      },
-      "metrics": {
-        "changePct": 2.91,
-        "intradayPct": 4.1,
-        "closePosition": 95,
-        "averageGapPct": 1.68,
-        "liquidityScore": 31,
-        "valuationScore": 88,
-        "institutionRatio": 4.71
-      },
-      "features": {
-        "changePct": 0.29100000000000004,
-        "intradayPct": 0.5125,
-        "closePosition": 0.9,
-        "averageGapPct": 0.112,
-        "liquidityScore": -0.38,
-        "valuationScore": 0.76,
-        "institutionRatio": 0.26166666666666666,
-        "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:7786",
-      "rank": 25,
+      "id": "2026-12-24:2597",
+      "rank": 35,
       "sourceDate": "2026-12-24",
-      "code": "7786",
-      "name": "東方風能",
+      "code": "2597",
+      "name": "潤弘",
       "market": "上市",
-      "close": 109,
-      "score": 72.6,
+      "close": 202,
+      "score": 73.5,
       "prediction": {
-        "direction": "漲",
-        "probability": 55.3,
-        "learningAdjustment": -3.4
+        "direction": "跌",
+        "probability": 44.1,
+        "learningAdjustment": -6.9
       },
       "metrics": {
-        "changePct": 9,
-        "intradayPct": 9.99,
-        "closePosition": 100,
-        "averageGapPct": 16.89,
-        "liquidityScore": 39,
-        "valuationScore": 100,
+        "changePct": 4.39,
+        "intradayPct": 5.76,
+        "closePosition": 88,
+        "averageGapPct": 2.48,
+        "liquidityScore": 100,
+        "valuationScore": 62,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.9,
-        "intradayPct": 1,
-        "closePosition": 1,
-        "averageGapPct": 1,
-        "liquidityScore": -0.22,
-        "valuationScore": 1,
+        "changePct": 0.43899999999999995,
+        "intradayPct": 0.72,
+        "closePosition": 0.76,
+        "averageGapPct": 0.16533333333333333,
+        "liquidityScore": 1,
+        "valuationScore": 0.24,
         "institutionRatio": 0,
-        "overheat": 0.5,
+        "overheat": 0,
         "peRisk": 0,
-        "pbRisk": 0
+        "pbRisk": 0.38125
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:5203",
-      "rank": 26,
+      "id": "2026-12-24:3090",
+      "rank": 36,
       "sourceDate": "2026-12-24",
-      "code": "5203",
-      "name": "訊連",
+      "code": "3090",
+      "name": "日電貿",
       "market": "上市",
-      "close": 71.9,
-      "score": 72.5,
+      "close": 118,
+      "score": 73.5,
       "prediction": {
         "direction": "跌",
-        "probability": 43.9,
-        "learningAdjustment": -6.5
+        "probability": 39.6,
+        "learningAdjustment": -8
       },
       "metrics": {
-        "changePct": 9.94,
-        "intradayPct": 9.94,
+        "changePct": 4.42,
+        "intradayPct": 1.29,
         "closePosition": 100,
-        "averageGapPct": 16.44,
+        "averageGapPct": 2.36,
         "liquidityScore": 100,
         "valuationScore": 100,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.994,
-        "intradayPct": 1,
+        "changePct": 0.442,
+        "intradayPct": 0.16125,
         "closePosition": 1,
-        "averageGapPct": 1,
+        "averageGapPct": 0.15733333333333333,
         "liquidityScore": 1,
         "valuationScore": 1,
         "institutionRatio": 0,
-        "overheat": 0.6566666666666666,
+        "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:6838",
-      "rank": 27,
+      "id": "2026-12-24:2301",
+      "rank": 37,
       "sourceDate": "2026-12-24",
-      "code": "6838",
-      "name": "台新藥",
+      "code": "2301",
+      "name": "光寶科",
       "market": "上市",
-      "close": 19.15,
-      "score": 71.7,
+      "close": 215,
+      "score": 73.2,
       "prediction": {
-        "direction": "漲",
-        "probability": 52.6,
-        "learningAdjustment": -3.8
+        "direction": "跌",
+        "probability": 40.1,
+        "learningAdjustment": -7.8
       },
       "metrics": {
-        "changePct": 9.74,
-        "intradayPct": 9.74,
-        "closePosition": 100,
-        "averageGapPct": 8.56,
-        "liquidityScore": 51,
-        "valuationScore": 68,
+        "changePct": 6.97,
+        "intradayPct": 1.65,
+        "closePosition": 85,
+        "averageGapPct": 3.33,
+        "liquidityScore": 100,
+        "valuationScore": 70,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.974,
-        "intradayPct": 1,
-        "closePosition": 1,
-        "averageGapPct": 0.5706666666666667,
-        "liquidityScore": 0.02,
-        "valuationScore": 0.36,
+        "changePct": 0.697,
+        "intradayPct": 0.20625,
+        "closePosition": 0.7,
+        "averageGapPct": 0.222,
+        "liquidityScore": 1,
+        "valuationScore": 0.4,
         "institutionRatio": 0,
-        "overheat": 0.6233333333333334,
+        "overheat": 0.16166666666666663,
+        "peRisk": 0,
+        "pbRisk": 0.12624999999999997
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2605",
+      "rank": 38,
+      "sourceDate": "2026-12-24",
+      "code": "2605",
+      "name": "新興",
+      "market": "上市",
+      "close": 32.6,
+      "score": 73,
+      "prediction": {
+        "direction": "跌",
+        "probability": 45.4,
+        "learningAdjustment": -6.3
+      },
+      "metrics": {
+        "changePct": 2.03,
+        "intradayPct": 2.03,
+        "closePosition": 100,
+        "averageGapPct": 4.89,
+        "liquidityScore": 90,
+        "valuationScore": 80,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.20299999999999999,
+        "intradayPct": 0.25375,
+        "closePosition": 1,
+        "averageGapPct": 0.32599999999999996,
+        "liquidityScore": 0.8,
+        "valuationScore": 0.6,
+        "institutionRatio": 0,
+        "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2887",
+      "rank": 39,
+      "sourceDate": "2026-12-24",
+      "code": "2887",
+      "name": "台新新光金",
+      "market": "上市",
+      "close": 32.1,
+      "score": 72.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 42.3,
+        "learningAdjustment": -6.9
+      },
+      "metrics": {
+        "changePct": 2.07,
+        "intradayPct": 2.07,
+        "closePosition": 100,
+        "averageGapPct": 1.39,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.207,
+        "intradayPct": 0.25875,
+        "closePosition": 1,
+        "averageGapPct": 0.09266666666666666,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6890",
+      "rank": 40,
+      "sourceDate": "2026-12-24",
+      "code": "6890",
+      "name": "來億-KY",
+      "market": "上市",
+      "close": 120,
+      "score": 72.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 40.2,
+        "learningAdjustment": -7.5
+      },
+      "metrics": {
+        "changePct": 6.67,
+        "intradayPct": 6.67,
+        "closePosition": 100,
+        "averageGapPct": -4.68,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.667,
+        "intradayPct": 0.83375,
+        "closePosition": 1,
+        "averageGapPct": -0.312,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0.11166666666666665,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2504",
+      "rank": 41,
+      "sourceDate": "2026-12-24",
+      "code": "2504",
+      "name": "國產",
+      "market": "上市",
+      "close": 33.5,
+      "score": 72.3,
+      "prediction": {
+        "direction": "跌",
+        "probability": 45,
+        "learningAdjustment": -6.1
+      },
+      "metrics": {
+        "changePct": 1.52,
+        "intradayPct": 1.67,
+        "closePosition": 100,
+        "averageGapPct": 4.26,
+        "liquidityScore": 88,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.152,
+        "intradayPct": 0.20875,
+        "closePosition": 1,
+        "averageGapPct": 0.284,
+        "liquidityScore": 0.76,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:3030",
+      "rank": 42,
+      "sourceDate": "2026-12-24",
+      "code": "3030",
+      "name": "德律",
+      "market": "上市",
+      "close": 214,
+      "score": 72.3,
+      "prediction": {
+        "direction": "跌",
+        "probability": 40.5,
+        "learningAdjustment": -7.4
+      },
+      "metrics": {
+        "changePct": 4.65,
+        "intradayPct": 3.38,
+        "closePosition": 91,
+        "averageGapPct": 0.64,
+        "liquidityScore": 100,
+        "valuationScore": 82,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.465,
+        "intradayPct": 0.4225,
+        "closePosition": 0.82,
+        "averageGapPct": 0.042666666666666665,
+        "liquidityScore": 1,
+        "valuationScore": 0.64,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0.09375
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:3680",
+      "rank": 43,
+      "sourceDate": "2026-12-24",
+      "code": "3680",
+      "name": "家登",
+      "market": "上櫃",
+      "close": 380,
+      "score": 72.1,
+      "prediction": {
+        "direction": "跌",
+        "probability": 41.1,
+        "learningAdjustment": -7.2
+      },
+      "metrics": {
+        "changePct": 4.97,
+        "intradayPct": 1.33,
+        "closePosition": 87,
+        "averageGapPct": 0.81,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": 18.4
+      },
+      "features": {
+        "changePct": 0.497,
+        "intradayPct": 0.16625,
+        "closePosition": 0.74,
+        "averageGapPct": 0.054000000000000006,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": 1,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:4569",
+      "rank": 44,
+      "sourceDate": "2026-12-24",
+      "code": "4569",
+      "name": "六方科-KY",
+      "market": "上市",
+      "close": 130,
+      "score": 71.9,
+      "prediction": {
+        "direction": "跌",
+        "probability": 48.5,
+        "learningAdjustment": -5
+      },
+      "metrics": {
+        "changePct": 5.69,
+        "intradayPct": 2.36,
+        "closePosition": 100,
+        "averageGapPct": 0.25,
+        "liquidityScore": 38,
+        "valuationScore": 88,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.5690000000000001,
+        "intradayPct": 0.295,
+        "closePosition": 1,
+        "averageGapPct": 0.016666666666666666,
+        "liquidityScore": -0.24,
+        "valuationScore": 0.76,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2233",
+      "rank": 45,
+      "sourceDate": "2026-12-24",
+      "code": "2233",
+      "name": "宇隆",
+      "market": "上市",
+      "close": 113.5,
+      "score": 71.8,
+      "prediction": {
+        "direction": "跌",
+        "probability": 46.6,
+        "learningAdjustment": -5.5
+      },
+      "metrics": {
+        "changePct": 1.34,
+        "intradayPct": 1.34,
+        "closePosition": 73,
+        "averageGapPct": 11.53,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.134,
+        "intradayPct": 0.1675,
+        "closePosition": 0.46,
+        "averageGapPct": 0.7686666666666666,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:9939",
+      "rank": 46,
+      "sourceDate": "2026-12-24",
+      "code": "9939",
+      "name": "宏全",
+      "market": "上市",
+      "close": 138,
+      "score": 71.7,
+      "prediction": {
+        "direction": "跌",
+        "probability": 45.5,
+        "learningAdjustment": -5.8
+      },
+      "metrics": {
+        "changePct": 1.1,
+        "intradayPct": 1.1,
+        "closePosition": 80,
+        "averageGapPct": 9.33,
+        "liquidityScore": 100,
+        "valuationScore": 100,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.11000000000000001,
+        "intradayPct": 0.1375,
+        "closePosition": 0.6,
+        "averageGapPct": 0.622,
+        "liquidityScore": 1,
+        "valuationScore": 1,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
       "id": "2026-12-24:1591",
-      "rank": 28,
+      "rank": 47,
       "sourceDate": "2026-12-24",
       "code": "1591",
       "name": "駿吉-KY",
@@ -29156,74 +29878,112 @@
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:4746",
-      "rank": 29,
+      "id": "2026-12-24:3048",
+      "rank": 48,
       "sourceDate": "2026-12-24",
-      "code": "4746",
-      "name": "台耀",
+      "code": "3048",
+      "name": "益登",
       "market": "上市",
-      "close": 46.2,
-      "score": 71.4,
+      "close": 42.45,
+      "score": 71.6,
       "prediction": {
-        "direction": "漲",
-        "probability": 55.4,
-        "learningAdjustment": -2.9
+        "direction": "跌",
+        "probability": 44.8,
+        "learningAdjustment": -5.9
       },
       "metrics": {
-        "changePct": 2.33,
-        "intradayPct": 2.44,
-        "closePosition": 58,
-        "averageGapPct": 7.89,
-        "liquidityScore": 61,
-        "valuationScore": 100,
+        "changePct": 1.43,
+        "intradayPct": 1.92,
+        "closePosition": 84,
+        "averageGapPct": 5.68,
+        "liquidityScore": 100,
+        "valuationScore": 88,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.233,
-        "intradayPct": 0.305,
-        "closePosition": 0.16,
-        "averageGapPct": 0.526,
-        "liquidityScore": 0.22,
-        "valuationScore": 1,
+        "changePct": 0.143,
+        "intradayPct": 0.24,
+        "closePosition": 0.68,
+        "averageGapPct": 0.37866666666666665,
+        "liquidityScore": 1,
+        "valuationScore": 0.76,
         "institutionRatio": 0,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:7710",
-      "rank": 30,
+      "id": "2026-12-24:4555",
+      "rank": 49,
       "sourceDate": "2026-12-24",
-      "code": "7710",
-      "name": "東擎科技",
+      "code": "4555",
+      "name": "氣立",
       "market": "上市",
-      "close": 131,
+      "close": 38.2,
       "score": 71.3,
       "prediction": {
-        "direction": "跌",
-        "probability": 47.4,
-        "learningAdjustment": -5.1
+        "direction": "漲",
+        "probability": 58.1,
+        "learningAdjustment": -2.1
       },
       "metrics": {
-        "changePct": 3.56,
-        "intradayPct": 5.22,
-        "closePosition": 58,
-        "averageGapPct": 15.48,
+        "changePct": 5.38,
+        "intradayPct": 2.28,
+        "closePosition": 47,
+        "averageGapPct": 9.86,
+        "liquidityScore": 33,
+        "valuationScore": 68,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": 0.538,
+        "intradayPct": 0.285,
+        "closePosition": -0.06,
+        "averageGapPct": 0.6573333333333333,
+        "liquidityScore": -0.34,
+        "valuationScore": 0.36,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0.04083333333333338,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:7861",
+      "rank": 50,
+      "sourceDate": "2026-12-24",
+      "code": "7861",
+      "name": "貝爾威勒",
+      "market": "上市",
+      "close": 440,
+      "score": 71.1,
+      "prediction": {
+        "direction": "跌",
+        "probability": 37.4,
+        "learningAdjustment": -7.8
+      },
+      "metrics": {
+        "changePct": 5.77,
+        "intradayPct": 4.64,
+        "closePosition": 94,
+        "averageGapPct": -0.77,
         "liquidityScore": 100,
         "valuationScore": 50,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.356,
-        "intradayPct": 0.6525,
-        "closePosition": 0.16,
-        "averageGapPct": 1,
+        "changePct": 0.577,
+        "intradayPct": 0.58,
+        "closePosition": 0.88,
+        "averageGapPct": -0.051333333333333335,
         "liquidityScore": 1,
         "valuationScore": 0,
         "institutionRatio": 0,
@@ -29232,949 +29992,341 @@
         "pbRisk": 0.29374999999999996
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3050",
-      "rank": 31,
+      "id": "2026-12-24:5489",
+      "rank": 768,
       "sourceDate": "2026-12-24",
-      "code": "3050",
-      "name": "鈺德",
-      "market": "上市",
-      "close": 9.97,
-      "score": 71.2,
-      "prediction": {
-        "direction": "漲",
-        "probability": 54.4,
-        "learningAdjustment": -3.1
-      },
-      "metrics": {
-        "changePct": 9.92,
-        "intradayPct": 10.29,
-        "closePosition": 100,
-        "averageGapPct": 9.44,
-        "liquidityScore": 39,
-        "valuationScore": 68,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.992,
-        "intradayPct": 1,
-        "closePosition": 1,
-        "averageGapPct": 0.6293333333333333,
-        "liquidityScore": -0.22,
-        "valuationScore": 0.36,
-        "institutionRatio": 0,
-        "overheat": 0.6533333333333333,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:8478",
-      "rank": 32,
-      "sourceDate": "2026-12-24",
-      "code": "8478",
-      "name": "東哥遊艇",
-      "market": "上市",
-      "close": 125.5,
-      "score": 71.2,
-      "prediction": {
-        "direction": "跌",
-        "probability": 46.8,
-        "learningAdjustment": -5.2
-      },
-      "metrics": {
-        "changePct": 9.61,
-        "intradayPct": 10.09,
-        "closePosition": 100,
-        "averageGapPct": 16.34,
-        "liquidityScore": 75,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.961,
-        "intradayPct": 1,
-        "closePosition": 1,
-        "averageGapPct": 1,
-        "liquidityScore": 0.5,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0.6016666666666666,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2349",
-      "rank": 33,
-      "sourceDate": "2026-12-24",
-      "code": "2349",
-      "name": "錸德",
-      "market": "上市",
-      "close": 9.51,
-      "score": 70.6,
-      "prediction": {
-        "direction": "跌",
-        "probability": 44.2,
-        "learningAdjustment": -5.7
-      },
-      "metrics": {
-        "changePct": 9.94,
-        "intradayPct": 10.58,
-        "closePosition": 100,
-        "averageGapPct": 8.56,
-        "liquidityScore": 74,
-        "valuationScore": 46,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.994,
-        "intradayPct": 1,
-        "closePosition": 1,
-        "averageGapPct": 0.5706666666666667,
-        "liquidityScore": 0.48,
-        "valuationScore": -0.08,
-        "institutionRatio": 0,
-        "overheat": 0.6566666666666666,
-        "peRisk": 1,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:8926",
-      "rank": 34,
-      "sourceDate": "2026-12-24",
-      "code": "8926",
-      "name": "台汽電",
-      "market": "上市",
-      "close": 56.3,
-      "score": 70.5,
-      "prediction": {
-        "direction": "跌",
-        "probability": 47.7,
-        "learningAdjustment": -4.7
-      },
-      "metrics": {
-        "changePct": 0.54,
-        "intradayPct": 1.08,
-        "closePosition": 62,
-        "averageGapPct": 12.47,
-        "liquidityScore": 100,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.054000000000000006,
-        "intradayPct": 0.135,
-        "closePosition": 0.24,
-        "averageGapPct": 0.8313333333333334,
-        "liquidityScore": 1,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3221",
-      "rank": 35,
-      "sourceDate": "2026-12-24",
-      "code": "3221",
-      "name": "台嘉碩",
+      "code": "5489",
+      "name": "彩富",
       "market": "上櫃",
-      "close": 39.85,
-      "score": 70.2,
+      "close": 44.35,
+      "score": 25.9,
       "prediction": {
         "direction": "跌",
-        "probability": 36.9,
-        "learningAdjustment": -7.7
+        "probability": 20.9,
+        "learningAdjustment": 3.9
       },
       "metrics": {
-        "changePct": 6.84,
-        "intradayPct": 4.32,
-        "closePosition": 89,
-        "averageGapPct": 0.81,
-        "liquidityScore": 100,
-        "valuationScore": 68,
-        "institutionRatio": -13.15
+        "changePct": -9.86,
+        "intradayPct": -5.64,
+        "closePosition": 2,
+        "averageGapPct": -0.94,
+        "liquidityScore": 51,
+        "valuationScore": 50,
+        "institutionRatio": -0.34
       },
       "features": {
-        "changePct": 0.6839999999999999,
-        "intradayPct": 0.54,
-        "closePosition": 0.78,
-        "averageGapPct": 0.054000000000000006,
-        "liquidityScore": 1,
-        "valuationScore": 0.36,
-        "institutionRatio": -0.7305555555555556,
-        "overheat": 0.13999999999999999,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2439",
-      "rank": 36,
-      "sourceDate": "2026-12-24",
-      "code": "2439",
-      "name": "美律",
-      "market": "上市",
-      "close": 61.8,
-      "score": 70.1,
-      "prediction": {
-        "direction": "跌",
-        "probability": 46.7,
-        "learningAdjustment": -4.8
-      },
-      "metrics": {
-        "changePct": 1.48,
-        "intradayPct": 1.48,
-        "closePosition": 61,
-        "averageGapPct": 7.61,
-        "liquidityScore": 97,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.148,
-        "intradayPct": 0.185,
-        "closePosition": 0.22,
-        "averageGapPct": 0.5073333333333333,
-        "liquidityScore": 0.94,
-        "valuationScore": 1,
-        "institutionRatio": 0,
+        "changePct": -0.986,
+        "intradayPct": -0.705,
+        "closePosition": -0.96,
+        "averageGapPct": -0.06266666666666666,
+        "liquidityScore": 0.02,
+        "valuationScore": 0,
+        "institutionRatio": -0.01888888888888889,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3694",
-      "rank": 37,
+      "id": "2026-12-24:5321",
+      "rank": 769,
       "sourceDate": "2026-12-24",
-      "code": "3694",
-      "name": "海華",
-      "market": "上市",
-      "close": 44.55,
-      "score": 70.1,
+      "code": "5321",
+      "name": "美而快",
+      "market": "上櫃",
+      "close": 45.35,
+      "score": 25.8,
       "prediction": {
         "direction": "跌",
-        "probability": 43.2,
-        "learningAdjustment": -5.8
+        "probability": 14.7,
+        "learningAdjustment": 1
       },
       "metrics": {
-        "changePct": 2.41,
-        "intradayPct": 1.14,
-        "closePosition": 69,
-        "averageGapPct": 18.01,
-        "liquidityScore": 100,
-        "valuationScore": 100,
-        "institutionRatio": null
+        "changePct": -4.43,
+        "intradayPct": -4.53,
+        "closePosition": 24,
+        "averageGapPct": -1.16,
+        "liquidityScore": 40,
+        "valuationScore": 50,
+        "institutionRatio": -22.42
       },
       "features": {
-        "changePct": 0.24100000000000002,
-        "intradayPct": 0.1425,
-        "closePosition": 0.38,
-        "averageGapPct": 1,
-        "liquidityScore": 1,
-        "valuationScore": 1,
-        "institutionRatio": 0,
+        "changePct": -0.44299999999999995,
+        "intradayPct": -0.56625,
+        "closePosition": -0.52,
+        "averageGapPct": -0.07733333333333332,
+        "liquidityScore": -0.2,
+        "valuationScore": 0,
+        "institutionRatio": -1,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:5522",
-      "rank": 38,
+      "id": "2026-12-24:6418",
+      "rank": 770,
       "sourceDate": "2026-12-24",
-      "code": "5522",
-      "name": "遠雄",
-      "market": "上市",
-      "close": 65.7,
-      "score": 70.1,
+      "code": "6418",
+      "name": "詠昇",
+      "market": "上櫃",
+      "close": 39.65,
+      "score": 25.8,
       "prediction": {
         "direction": "跌",
-        "probability": 45.6,
-        "learningAdjustment": -5.1
+        "probability": 12.6,
+        "learningAdjustment": -0.2
       },
       "metrics": {
-        "changePct": 1.39,
-        "intradayPct": 1.23,
-        "closePosition": 100,
-        "averageGapPct": 4.55,
-        "liquidityScore": 69,
-        "valuationScore": 100,
-        "institutionRatio": null
+        "changePct": -6.15,
+        "intradayPct": -5.82,
+        "closePosition": 14,
+        "averageGapPct": -2.32,
+        "liquidityScore": 84,
+        "valuationScore": 50,
+        "institutionRatio": -6.43
       },
       "features": {
-        "changePct": 0.13899999999999998,
-        "intradayPct": 0.15375,
-        "closePosition": 1,
-        "averageGapPct": 0.30333333333333334,
-        "liquidityScore": 0.38,
-        "valuationScore": 1,
-        "institutionRatio": 0,
+        "changePct": -0.615,
+        "intradayPct": -0.7275,
+        "closePosition": -0.72,
+        "averageGapPct": -0.15466666666666665,
+        "liquidityScore": 0.68,
+        "valuationScore": 0,
+        "institutionRatio": -0.3572222222222222,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:1736",
-      "rank": 39,
+      "id": "2026-12-24:4561",
+      "rank": 771,
       "sourceDate": "2026-12-24",
-      "code": "1736",
-      "name": "喬山",
-      "market": "上市",
-      "close": 115,
-      "score": 70,
+      "code": "4561",
+      "name": "健椿",
+      "market": "上櫃",
+      "close": 49.75,
+      "score": 25.6,
       "prediction": {
         "direction": "跌",
-        "probability": 47.1,
-        "learningAdjustment": -4.7
+        "probability": 10.5,
+        "learningAdjustment": -1.6
       },
       "metrics": {
-        "changePct": 1.77,
-        "intradayPct": 0,
-        "closePosition": 83,
-        "averageGapPct": 10.7,
-        "liquidityScore": 68,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.177,
-        "intradayPct": 0,
-        "closePosition": 0.66,
-        "averageGapPct": 0.7133333333333333,
-        "liquidityScore": 0.36,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6472",
-      "rank": 40,
-      "sourceDate": "2026-12-24",
-      "code": "6472",
-      "name": "保瑞",
-      "market": "上市",
-      "close": 372,
-      "score": 70,
-      "prediction": {
-        "direction": "跌",
-        "probability": 43,
-        "learningAdjustment": -5.8
-      },
-      "metrics": {
-        "changePct": 4.64,
-        "intradayPct": 3.05,
-        "closePosition": 61,
-        "averageGapPct": 19.46,
+        "changePct": -3.02,
+        "intradayPct": -5.78,
+        "closePosition": 0,
+        "averageGapPct": -5.04,
         "liquidityScore": 100,
         "valuationScore": 50,
-        "institutionRatio": null
+        "institutionRatio": 2.03
       },
       "features": {
-        "changePct": 0.46399999999999997,
-        "intradayPct": 0.38125,
-        "closePosition": 0.22,
-        "averageGapPct": 1,
+        "changePct": -0.302,
+        "intradayPct": -0.7225,
+        "closePosition": -1,
+        "averageGapPct": -0.336,
         "liquidityScore": 1,
         "valuationScore": 0,
-        "institutionRatio": 0,
+        "institutionRatio": 0.11277777777777777,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:2535",
-      "rank": 41,
+      "id": "2026-12-24:3004",
+      "rank": 772,
       "sourceDate": "2026-12-24",
-      "code": "2535",
-      "name": "達欣工",
+      "code": "3004",
+      "name": "豐達科",
       "market": "上市",
-      "close": 92.8,
-      "score": 69.9,
-      "prediction": {
-        "direction": "漲",
-        "probability": 50.6,
-        "learningAdjustment": -3.6
-      },
-      "metrics": {
-        "changePct": 0.76,
-        "intradayPct": 1.64,
-        "closePosition": 76,
-        "averageGapPct": 7.36,
-        "liquidityScore": 69,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.076,
-        "intradayPct": 0.205,
-        "closePosition": 0.52,
-        "averageGapPct": 0.4906666666666667,
-        "liquidityScore": 0.38,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6446",
-      "rank": 42,
-      "sourceDate": "2026-12-24",
-      "code": "6446",
-      "name": "藥華藥",
-      "market": "上市",
-      "close": 1445,
-      "score": 69.6,
+      "close": 110.5,
+      "score": 25.5,
       "prediction": {
         "direction": "跌",
-        "probability": 36.1,
-        "learningAdjustment": -7.6
+        "probability": 13.5,
+        "learningAdjustment": 0.4
       },
       "metrics": {
-        "changePct": 9.06,
-        "intradayPct": 7.04,
-        "closePosition": 91,
-        "averageGapPct": 13.39,
-        "liquidityScore": 100,
-        "valuationScore": 8,
+        "changePct": -2.21,
+        "intradayPct": -3.49,
+        "closePosition": 0,
+        "averageGapPct": -6.38,
+        "liquidityScore": 62,
+        "valuationScore": 88,
         "institutionRatio": null
       },
       "features": {
-        "changePct": 0.906,
-        "intradayPct": 0.88,
-        "closePosition": 0.82,
-        "averageGapPct": 0.8926666666666667,
-        "liquidityScore": 1,
-        "valuationScore": -0.84,
+        "changePct": -0.221,
+        "intradayPct": -0.43625,
+        "closePosition": -1,
+        "averageGapPct": -0.42533333333333334,
+        "liquidityScore": 0.24,
+        "valuationScore": 0.76,
         "institutionRatio": 0,
-        "overheat": 0.5100000000000001,
-        "peRisk": 0.5158333333333334,
-        "pbRisk": 1
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3324",
-      "rank": 43,
+      "id": "2026-12-24:1799",
+      "rank": 773,
       "sourceDate": "2026-12-24",
-      "code": "3324",
-      "name": "雙鴻",
+      "code": "1799",
+      "name": "易威",
       "market": "上櫃",
-      "close": 795,
-      "score": 69.6,
+      "close": 28.2,
+      "score": 25.5,
       "prediction": {
         "direction": "跌",
-        "probability": 41.6,
-        "learningAdjustment": -6.1
+        "probability": 16.5,
+        "learningAdjustment": 2
       },
       "metrics": {
-        "changePct": 4.74,
-        "intradayPct": 2.98,
-        "closePosition": 61,
-        "averageGapPct": 0.51,
-        "liquidityScore": 100,
-        "valuationScore": 70,
-        "institutionRatio": 3.03
-      },
-      "features": {
-        "changePct": 0.47400000000000003,
-        "intradayPct": 0.3725,
-        "closePosition": 0.22,
-        "averageGapPct": 0.034,
-        "liquidityScore": 1,
-        "valuationScore": 0.4,
-        "institutionRatio": 0.16833333333333333,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0.12250000000000005
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:1103",
-      "rank": 44,
-      "sourceDate": "2026-12-24",
-      "code": "1103",
-      "name": "嘉泥",
-      "market": "上市",
-      "close": 12.25,
-      "score": 69.5,
-      "prediction": {
-        "direction": "跌",
-        "probability": 48.8,
-        "learningAdjustment": -4
-      },
-      "metrics": {
-        "changePct": 2.08,
-        "intradayPct": 2.51,
-        "closePosition": 86,
-        "averageGapPct": 1.74,
-        "liquidityScore": 60,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.20800000000000002,
-        "intradayPct": 0.31375,
-        "closePosition": 0.72,
-        "averageGapPct": 0.116,
-        "liquidityScore": 0.2,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:5478",
-      "rank": 45,
-      "sourceDate": "2026-12-24",
-      "code": "5478",
-      "name": "智冠",
-      "market": "上櫃",
-      "close": 98.5,
-      "score": 69.5,
-      "prediction": {
-        "direction": "漲",
-        "probability": 54.2,
-        "learningAdjustment": -2.5
-      },
-      "metrics": {
-        "changePct": 2.82,
-        "intradayPct": 1.55,
-        "closePosition": 76,
-        "averageGapPct": 0.16,
-        "liquidityScore": 38,
-        "valuationScore": 100,
-        "institutionRatio": 44.68
-      },
-      "features": {
-        "changePct": 0.282,
-        "intradayPct": 0.19375,
-        "closePosition": 0.52,
-        "averageGapPct": 0.010666666666666666,
-        "liquidityScore": -0.24,
-        "valuationScore": 1,
-        "institutionRatio": 1,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3447",
-      "rank": 46,
-      "sourceDate": "2026-12-24",
-      "code": "3447",
-      "name": "展達",
-      "market": "上市",
-      "close": 23.1,
-      "score": 69.4,
-      "prediction": {
-        "direction": "跌",
-        "probability": 48,
-        "learningAdjustment": -4.2
-      },
-      "metrics": {
-        "changePct": 10,
-        "intradayPct": 8.45,
-        "closePosition": 100,
-        "averageGapPct": 17.38,
-        "liquidityScore": 58,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 1,
-        "intradayPct": 1,
-        "closePosition": 1,
-        "averageGapPct": 1,
-        "liquidityScore": 0.16,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0.6666666666666666,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:5288",
-      "rank": 47,
-      "sourceDate": "2026-12-24",
-      "code": "5288",
-      "name": "豐祥-KY",
-      "market": "上市",
-      "close": 184,
-      "score": 69.4,
-      "prediction": {
-        "direction": "漲",
-        "probability": 50.9,
-        "learningAdjustment": -3.3
-      },
-      "metrics": {
-        "changePct": 0.55,
-        "intradayPct": 0.55,
-        "closePosition": 86,
-        "averageGapPct": 10.55,
-        "liquidityScore": 53,
-        "valuationScore": 100,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.05500000000000001,
-        "intradayPct": 0.06875,
-        "closePosition": 0.72,
-        "averageGapPct": 0.7033333333333334,
-        "liquidityScore": 0.06,
-        "valuationScore": 1,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:8076",
-      "rank": 48,
-      "sourceDate": "2026-12-24",
-      "code": "8076",
-      "name": "伍豐",
-      "market": "上櫃",
-      "close": 20.55,
-      "score": 69.3,
-      "prediction": {
-        "direction": "跌",
-        "probability": 42.2,
-        "learningAdjustment": -5.8
-      },
-      "metrics": {
-        "changePct": 5.93,
-        "intradayPct": 3.79,
-        "closePosition": 57,
-        "averageGapPct": -0.39,
-        "liquidityScore": 91,
-        "valuationScore": 80,
-        "institutionRatio": -3.12
-      },
-      "features": {
-        "changePct": 0.593,
-        "intradayPct": 0.47375,
-        "closePosition": 0.14,
-        "averageGapPct": -0.026000000000000002,
-        "liquidityScore": 0.82,
-        "valuationScore": 0.6,
-        "institutionRatio": -0.17333333333333334,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3379",
-      "rank": 49,
-      "sourceDate": "2026-12-24",
-      "code": "3379",
-      "name": "彬台",
-      "market": "上櫃",
-      "close": 31.95,
-      "score": 68.9,
-      "prediction": {
-        "direction": "跌",
-        "probability": 43.1,
-        "learningAdjustment": -5.3
-      },
-      "metrics": {
-        "changePct": 9.98,
-        "intradayPct": 7.04,
-        "closePosition": 100,
-        "averageGapPct": 1.27,
-        "liquidityScore": 79,
-        "valuationScore": 80,
-        "institutionRatio": 14.24
-      },
-      "features": {
-        "changePct": 0.998,
-        "intradayPct": 0.88,
-        "closePosition": 1,
-        "averageGapPct": 0.08466666666666667,
-        "liquidityScore": 0.58,
-        "valuationScore": 0.6,
-        "institutionRatio": 0.7911111111111111,
-        "overheat": 0.6633333333333334,
-        "peRisk": 0.16666666666666666,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3005",
-      "rank": 50,
-      "sourceDate": "2026-12-24",
-      "code": "3005",
-      "name": "神基",
-      "market": "上市",
-      "close": 123,
-      "score": 68.8,
-      "prediction": {
-        "direction": "跌",
-        "probability": 42,
-        "learningAdjustment": -5.6
-      },
-      "metrics": {
-        "changePct": 0.82,
-        "intradayPct": 0.82,
-        "closePosition": 80,
-        "averageGapPct": 16.14,
-        "liquidityScore": 100,
-        "valuationScore": 82,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": 0.08199999999999999,
-        "intradayPct": 0.1025,
-        "closePosition": 0.6,
-        "averageGapPct": 1,
-        "liquidityScore": 1,
-        "valuationScore": 0.64,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:7769",
-      "rank": 800,
-      "sourceDate": "2026-12-24",
-      "code": "7769",
-      "name": "鴻勁",
-      "market": "上市",
-      "close": 2445,
-      "score": 20.2,
-      "prediction": {
-        "direction": "跌",
-        "probability": 8.9,
-        "learningAdjustment": -0.8
-      },
-      "metrics": {
-        "changePct": -7.21,
-        "intradayPct": -7.21,
-        "closePosition": 4,
-        "averageGapPct": -17.49,
-        "liquidityScore": 100,
+        "changePct": -6.16,
+        "intradayPct": -1.05,
+        "closePosition": 0,
+        "averageGapPct": -2.46,
+        "liquidityScore": 71,
         "valuationScore": 50,
-        "institutionRatio": null
+        "institutionRatio": -10.56
       },
       "features": {
-        "changePct": -0.721,
-        "intradayPct": -0.90125,
-        "closePosition": -0.92,
-        "averageGapPct": -1,
-        "liquidityScore": 1,
+        "changePct": -0.616,
+        "intradayPct": -0.13125,
+        "closePosition": -1,
+        "averageGapPct": -0.164,
+        "liquidityScore": 0.42,
         "valuationScore": 0,
-        "institutionRatio": 0,
+        "institutionRatio": -0.5866666666666667,
         "overheat": 0,
         "peRisk": 0,
-        "pbRisk": 0.37
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:1727",
-      "rank": 801,
-      "sourceDate": "2026-12-24",
-      "code": "1727",
-      "name": "中華化",
-      "market": "上市",
-      "close": 54.4,
-      "score": 20,
-      "prediction": {
-        "direction": "跌",
-        "probability": 11.4,
-        "learningAdjustment": 1.2
-      },
-      "metrics": {
-        "changePct": -9.48,
-        "intradayPct": -8.26,
-        "closePosition": 6,
-        "averageGapPct": -16.2,
-        "liquidityScore": 81,
-        "valuationScore": 28,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.9480000000000001,
-        "intradayPct": -1,
-        "closePosition": -0.88,
-        "averageGapPct": -1,
-        "liquidityScore": 0.62,
-        "valuationScore": -0.44,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.3233333333333333,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:2383",
-      "rank": 802,
+      "id": "2026-12-24:6938",
+      "rank": 774,
       "sourceDate": "2026-12-24",
-      "code": "2383",
-      "name": "台光電",
-      "market": "上市",
-      "close": 3090,
-      "score": 19.9,
+      "code": "6938",
+      "name": "藍新資訊",
+      "market": "上櫃",
+      "close": 109.5,
+      "score": 25.4,
       "prediction": {
         "direction": "跌",
-        "probability": 8.8,
-        "learningAdjustment": -0.7
-      },
-      "metrics": {
-        "changePct": -8.85,
-        "intradayPct": -8.58,
-        "closePosition": 1,
-        "averageGapPct": -20.23,
-        "liquidityScore": 100,
-        "valuationScore": 30,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.885,
-        "intradayPct": -1,
-        "closePosition": -0.98,
-        "averageGapPct": -1,
-        "liquidityScore": 1,
-        "valuationScore": -0.4,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 1
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2308",
-      "rank": 803,
-      "sourceDate": "2026-12-24",
-      "code": "2308",
-      "name": "台達電",
-      "market": "上市",
-      "close": 990,
-      "score": 19.8,
-      "prediction": {
-        "direction": "跌",
-        "probability": 8.4,
+        "probability": 11.1,
         "learningAdjustment": -1.1
       },
       "metrics": {
-        "changePct": -6.6,
-        "intradayPct": -8.33,
-        "closePosition": 0,
-        "averageGapPct": -6.47,
-        "liquidityScore": 100,
-        "valuationScore": 30,
-        "institutionRatio": null
+        "changePct": -4.37,
+        "intradayPct": -4.78,
+        "closePosition": 20,
+        "averageGapPct": -1.51,
+        "liquidityScore": 81,
+        "valuationScore": 50,
+        "institutionRatio": -15.6
       },
       "features": {
-        "changePct": -0.6599999999999999,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -0.4313333333333333,
-        "liquidityScore": 1,
-        "valuationScore": -0.4,
-        "institutionRatio": 0,
+        "changePct": -0.437,
+        "intradayPct": -0.5975,
+        "closePosition": -0.6,
+        "averageGapPct": -0.10066666666666667,
+        "liquidityScore": 0.62,
+        "valuationScore": 0,
+        "institutionRatio": -0.8666666666666667,
         "overheat": 0,
         "peRisk": 0,
-        "pbRisk": 0.51
+        "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3535",
-      "rank": 804,
+      "id": "2026-12-24:6221",
+      "rank": 775,
       "sourceDate": "2026-12-24",
-      "code": "3535",
-      "name": "晶彩科",
-      "market": "上市",
-      "close": 44.5,
-      "score": 19.8,
+      "code": "6221",
+      "name": "晉泰",
+      "market": "上櫃",
+      "close": 41.7,
+      "score": 25.2,
       "prediction": {
         "direction": "跌",
-        "probability": 14,
-        "learningAdjustment": 2.9
+        "probability": 10.6,
+        "learningAdjustment": -1.3
       },
       "metrics": {
-        "changePct": -7.1,
-        "intradayPct": -5.92,
-        "closePosition": 0,
-        "averageGapPct": -14.27,
-        "liquidityScore": 46,
+        "changePct": -5.23,
+        "intradayPct": -7.33,
+        "closePosition": 6,
+        "averageGapPct": -3.14,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": -1.04
+      },
+      "features": {
+        "changePct": -0.523,
+        "intradayPct": -0.91625,
+        "closePosition": -0.88,
+        "averageGapPct": -0.20933333333333334,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": -0.05777777777777778,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2413",
+      "rank": 776,
+      "sourceDate": "2026-12-24",
+      "code": "2413",
+      "name": "環科",
+      "market": "上市",
+      "close": 48,
+      "score": 25.1,
+      "prediction": {
+        "direction": "跌",
+        "probability": 10.3,
+        "learningAdjustment": -1.5
+      },
+      "metrics": {
+        "changePct": -3.42,
+        "intradayPct": -4.76,
+        "closePosition": 3,
+        "averageGapPct": -11.75,
+        "liquidityScore": 100,
         "valuationScore": 70,
         "institutionRatio": null
       },
       "features": {
-        "changePct": -0.71,
-        "intradayPct": -0.74,
-        "closePosition": -1,
-        "averageGapPct": -0.9513333333333333,
-        "liquidityScore": -0.08,
+        "changePct": -0.34199999999999997,
+        "intradayPct": -0.595,
+        "closePosition": -0.94,
+        "averageGapPct": -0.7833333333333333,
+        "liquidityScore": 1,
         "valuationScore": 0.4,
         "institutionRatio": 0,
         "overheat": 0,
@@ -30182,923 +30334,771 @@
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:4722",
-      "rank": 805,
+      "id": "2026-12-24:3285",
+      "rank": 777,
       "sourceDate": "2026-12-24",
-      "code": "4722",
-      "name": "國精化",
-      "market": "上市",
-      "close": 85.8,
-      "score": 19.8,
+      "code": "3285",
+      "name": "微端",
+      "market": "上櫃",
+      "close": 49.35,
+      "score": 24.8,
       "prediction": {
         "direction": "跌",
-        "probability": 10.4,
-        "learningAdjustment": 0.6
-      },
-      "metrics": {
-        "changePct": -7.24,
-        "intradayPct": -8.24,
-        "closePosition": 0,
-        "averageGapPct": -11.22,
-        "liquidityScore": 82,
-        "valuationScore": 68,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.724,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -0.748,
-        "liquidityScore": 0.64,
-        "valuationScore": 0.36,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6451",
-      "rank": 806,
-      "sourceDate": "2026-12-24",
-      "code": "6451",
-      "name": "訊芯-KY",
-      "market": "上市",
-      "close": 185,
-      "score": 19.8,
-      "prediction": {
-        "direction": "跌",
-        "probability": 9.8,
-        "learningAdjustment": 0.1
-      },
-      "metrics": {
-        "changePct": -9.98,
-        "intradayPct": -8.19,
-        "closePosition": 0,
-        "averageGapPct": -13.67,
-        "liquidityScore": 100,
-        "valuationScore": 46,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.998,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -0.9113333333333333,
-        "liquidityScore": 1,
-        "valuationScore": -0.08,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 1,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6715",
-      "rank": 807,
-      "sourceDate": "2026-12-24",
-      "code": "6715",
-      "name": "嘉基",
-      "market": "上市",
-      "close": 177.5,
-      "score": 19.6,
-      "prediction": {
-        "direction": "跌",
-        "probability": 9.6,
-        "learningAdjustment": 0
-      },
-      "metrics": {
-        "changePct": -9.9,
-        "intradayPct": -8.27,
-        "closePosition": 0,
-        "averageGapPct": -28.71,
-        "liquidityScore": 100,
-        "valuationScore": 46,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.99,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -1,
-        "liquidityScore": 1,
-        "valuationScore": -0.08,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 1,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:7795",
-      "rank": 808,
-      "sourceDate": "2026-12-24",
-      "code": "7795",
-      "name": "長廣",
-      "market": "上市",
-      "close": 207.5,
-      "score": 19.6,
-      "prediction": {
-        "direction": "跌",
-        "probability": 8.7,
-        "learningAdjustment": -0.7
-      },
-      "metrics": {
-        "changePct": -7.98,
-        "intradayPct": -7.98,
-        "closePosition": 8,
-        "averageGapPct": -21.72,
-        "liquidityScore": 100,
-        "valuationScore": 28,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.798,
-        "intradayPct": -0.9975,
-        "closePosition": -0.84,
-        "averageGapPct": -1,
-        "liquidityScore": 1,
-        "valuationScore": -0.44,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.27266666666666667,
-        "pbRisk": 0.16874999999999996
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3094",
-      "rank": 809,
-      "sourceDate": "2026-12-24",
-      "code": "3094",
-      "name": "聯傑",
-      "market": "上市",
-      "close": 31.8,
-      "score": 19.4,
-      "prediction": {
-        "direction": "跌",
-        "probability": 12.2,
-        "learningAdjustment": 1.9
-      },
-      "metrics": {
-        "changePct": -5.92,
-        "intradayPct": -5.92,
-        "closePosition": 0,
-        "averageGapPct": -7.77,
-        "liquidityScore": 53,
-        "valuationScore": 68,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.592,
-        "intradayPct": -0.74,
-        "closePosition": -1,
-        "averageGapPct": -0.518,
-        "liquidityScore": 0.06,
-        "valuationScore": 0.36,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.1328333333333333,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6155",
-      "rank": 810,
-      "sourceDate": "2026-12-24",
-      "code": "6155",
-      "name": "鈞寶",
-      "market": "上市",
-      "close": 37.8,
-      "score": 19.4,
-      "prediction": {
-        "direction": "跌",
-        "probability": 13.9,
-        "learningAdjustment": 3
-      },
-      "metrics": {
-        "changePct": -7.24,
-        "intradayPct": -7.24,
-        "closePosition": 0,
-        "averageGapPct": -9.48,
-        "liquidityScore": 41,
-        "valuationScore": 68,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.724,
-        "intradayPct": -0.905,
-        "closePosition": -1,
-        "averageGapPct": -0.632,
-        "liquidityScore": -0.18,
-        "valuationScore": 0.36,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6789",
-      "rank": 811,
-      "sourceDate": "2026-12-24",
-      "code": "6789",
-      "name": "采鈺",
-      "market": "上市",
-      "close": 288,
-      "score": 19.3,
-      "prediction": {
-        "direction": "跌",
-        "probability": 8.4,
-        "learningAdjustment": -0.9
-      },
-      "metrics": {
-        "changePct": -6.49,
-        "intradayPct": -6.49,
-        "closePosition": 7,
-        "averageGapPct": -9.38,
-        "liquidityScore": 100,
-        "valuationScore": 28,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.649,
-        "intradayPct": -0.81125,
-        "closePosition": -0.86,
-        "averageGapPct": -0.6253333333333334,
-        "liquidityScore": 1,
-        "valuationScore": -0.44,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.21400000000000005,
-        "pbRisk": 0.10124999999999995
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2454",
-      "rank": 812,
-      "sourceDate": "2026-12-24",
-      "code": "2454",
-      "name": "聯發科",
-      "market": "上市",
-      "close": 3510,
-      "score": 19.1,
-      "prediction": {
-        "direction": "跌",
-        "probability": 7.4,
-        "learningAdjustment": -1.7
-      },
-      "metrics": {
-        "changePct": -5.9,
-        "intradayPct": -5.9,
-        "closePosition": 2,
-        "averageGapPct": -5.2,
-        "liquidityScore": 100,
-        "valuationScore": 8,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.5900000000000001,
-        "intradayPct": -0.7375,
-        "closePosition": -0.96,
-        "averageGapPct": -0.3466666666666667,
-        "liquidityScore": 1,
-        "valuationScore": -0.84,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.3576666666666667,
-        "pbRisk": 1
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6668",
-      "rank": 813,
-      "sourceDate": "2026-12-24",
-      "code": "6668",
-      "name": "中揚光",
-      "market": "上市",
-      "close": 33,
-      "score": 19.1,
-      "prediction": {
-        "direction": "跌",
-        "probability": 12.9,
-        "learningAdjustment": 2.5
-      },
-      "metrics": {
-        "changePct": -5.44,
-        "intradayPct": -5.44,
-        "closePosition": 0,
-        "averageGapPct": -8.05,
-        "liquidityScore": 42,
-        "valuationScore": 68,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.544,
-        "intradayPct": -0.68,
-        "closePosition": -1,
-        "averageGapPct": -0.5366666666666667,
-        "liquidityScore": -0.16,
-        "valuationScore": 0.36,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2455",
-      "rank": 814,
-      "sourceDate": "2026-12-24",
-      "code": "2455",
-      "name": "全新",
-      "market": "上市",
-      "close": 266.5,
-      "score": 19,
-      "prediction": {
-        "direction": "跌",
-        "probability": 8.9,
-        "learningAdjustment": -0.3
-      },
-      "metrics": {
-        "changePct": -9.97,
-        "intradayPct": -16.72,
-        "closePosition": 0,
-        "averageGapPct": -14.95,
-        "liquidityScore": 100,
-        "valuationScore": 8,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.9970000000000001,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -0.9966666666666666,
-        "liquidityScore": 1,
-        "valuationScore": -0.84,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.30849999999999994,
-        "pbRisk": 0.9637500000000001
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:2486",
-      "rank": 815,
-      "sourceDate": "2026-12-24",
-      "code": "2486",
-      "name": "一詮",
-      "market": "上市",
-      "close": 115,
-      "score": 19,
-      "prediction": {
-        "direction": "跌",
-        "probability": 9.3,
-        "learningAdjustment": 0
-      },
-      "metrics": {
-        "changePct": -9.09,
-        "intradayPct": -8.73,
-        "closePosition": 0,
-        "averageGapPct": -14.48,
-        "liquidityScore": 100,
-        "valuationScore": 28,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.909,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -0.9653333333333334,
-        "liquidityScore": 1,
-        "valuationScore": -0.44,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.5998333333333332,
-        "pbRisk": 0.030000000000000027
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6831",
-      "rank": 816,
-      "sourceDate": "2026-12-24",
-      "code": "6831",
-      "name": "邁科",
-      "market": "上市",
-      "close": 200,
-      "score": 19,
-      "prediction": {
-        "direction": "跌",
-        "probability": 10.8,
-        "learningAdjustment": 1.1
-      },
-      "metrics": {
-        "changePct": -8.26,
-        "intradayPct": -8.26,
-        "closePosition": 0,
-        "averageGapPct": -15.06,
-        "liquidityScore": 79,
-        "valuationScore": 50,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.826,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -1,
-        "liquidityScore": 0.58,
-        "valuationScore": 0,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0.07250000000000001
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6937",
-      "rank": 817,
-      "sourceDate": "2026-12-24",
-      "code": "6937",
-      "name": "天虹",
-      "market": "上市",
-      "close": 159,
-      "score": 19,
-      "prediction": {
-        "direction": "跌",
-        "probability": 11.9,
-        "learningAdjustment": 1.9
-      },
-      "metrics": {
-        "changePct": -8.09,
-        "intradayPct": -7.02,
-        "closePosition": 0,
-        "averageGapPct": -10.85,
-        "liquidityScore": 69,
-        "valuationScore": 50,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.8089999999999999,
-        "intradayPct": -0.8775,
-        "closePosition": -1,
-        "averageGapPct": -0.7233333333333333,
-        "liquidityScore": 0.38,
-        "valuationScore": 0,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3055",
-      "rank": 818,
-      "sourceDate": "2026-12-24",
-      "code": "3055",
-      "name": "蔚華科",
-      "market": "上市",
-      "close": 101,
-      "score": 18.9,
-      "prediction": {
-        "direction": "跌",
-        "probability": 9.8,
+        "probability": 13.2,
         "learningAdjustment": 0.5
       },
       "metrics": {
-        "changePct": -9.82,
-        "intradayPct": -8.18,
-        "closePosition": 0,
-        "averageGapPct": -13.39,
-        "liquidityScore": 100,
-        "valuationScore": 30,
-        "institutionRatio": null
+        "changePct": -4.73,
+        "intradayPct": -5.64,
+        "closePosition": 8,
+        "averageGapPct": -1.65,
+        "liquidityScore": 67,
+        "valuationScore": 50,
+        "institutionRatio": -2.97
       },
       "features": {
-        "changePct": -0.982,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -0.8926666666666667,
-        "liquidityScore": 1,
-        "valuationScore": -0.4,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0,
-        "pbRisk": 0.34125000000000005
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6885",
-      "rank": 819,
-      "sourceDate": "2026-12-24",
-      "code": "6885",
-      "name": "全福生技",
-      "market": "上市",
-      "close": 24.3,
-      "score": 18.7,
-      "prediction": {
-        "direction": "跌",
-        "probability": 12.8,
-        "learningAdjustment": 2.6
-      },
-      "metrics": {
-        "changePct": -4.89,
-        "intradayPct": -6.36,
-        "closePosition": 0,
-        "averageGapPct": -6.43,
-        "liquidityScore": 33,
-        "valuationScore": 68,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.489,
-        "intradayPct": -0.795,
-        "closePosition": -1,
-        "averageGapPct": -0.42866666666666664,
-        "liquidityScore": -0.34,
-        "valuationScore": 0.36,
-        "institutionRatio": 0,
+        "changePct": -0.47300000000000003,
+        "intradayPct": -0.705,
+        "closePosition": -0.84,
+        "averageGapPct": -0.11,
+        "liquidityScore": 0.34,
+        "valuationScore": 0,
+        "institutionRatio": -0.165,
         "overheat": 0,
         "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:6515",
-      "rank": 820,
+      "id": "2026-12-24:4128",
+      "rank": 778,
       "sourceDate": "2026-12-24",
-      "code": "6515",
-      "name": "穎崴",
+      "code": "4128",
+      "name": "中天",
+      "market": "上櫃",
+      "close": 13.15,
+      "score": 24.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 13.3,
+        "learningAdjustment": 0.7
+      },
+      "metrics": {
+        "changePct": -2.95,
+        "intradayPct": -4.36,
+        "closePosition": 8,
+        "averageGapPct": -0.75,
+        "liquidityScore": 47,
+        "valuationScore": 50,
+        "institutionRatio": -26.34
+      },
+      "features": {
+        "changePct": -0.29500000000000004,
+        "intradayPct": -0.545,
+        "closePosition": -0.84,
+        "averageGapPct": -0.05,
+        "liquidityScore": -0.06,
+        "valuationScore": 0,
+        "institutionRatio": -1,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6148",
+      "rank": 779,
+      "sourceDate": "2026-12-24",
+      "code": "6148",
+      "name": "驊宏資",
+      "market": "上櫃",
+      "close": 42.7,
+      "score": 24,
+      "prediction": {
+        "direction": "跌",
+        "probability": 11.4,
+        "learningAdjustment": -0.4
+      },
+      "metrics": {
+        "changePct": -8.76,
+        "intradayPct": -9.15,
+        "closePosition": 10,
+        "averageGapPct": -4.69,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": -9.76
+      },
+      "features": {
+        "changePct": -0.876,
+        "intradayPct": -1,
+        "closePosition": -0.8,
+        "averageGapPct": -0.3126666666666667,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": -0.5422222222222222,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:2468",
+      "rank": 780,
+      "sourceDate": "2026-12-24",
+      "code": "2468",
+      "name": "華經",
       "market": "上市",
-      "close": 2665,
-      "score": 18.5,
+      "close": 66.4,
+      "score": 23.9,
+      "prediction": {
+        "direction": "跌",
+        "probability": 9.4,
+        "learningAdjustment": -1.7
+      },
+      "metrics": {
+        "changePct": -5.14,
+        "intradayPct": -6.87,
+        "closePosition": 14,
+        "averageGapPct": -7.09,
+        "liquidityScore": 100,
+        "valuationScore": 28,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": -0.514,
+        "intradayPct": -0.85875,
+        "closePosition": -0.72,
+        "averageGapPct": -0.4726666666666667,
+        "liquidityScore": 1,
+        "valuationScore": -0.44,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0.23033333333333333,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6548",
+      "rank": 781,
+      "sourceDate": "2026-12-24",
+      "code": "6548",
+      "name": "長科*",
+      "market": "上櫃",
+      "close": 52.2,
+      "score": 23.4,
+      "prediction": {
+        "direction": "跌",
+        "probability": 9.4,
+        "learningAdjustment": -1.6
+      },
+      "metrics": {
+        "changePct": -3.33,
+        "intradayPct": -5.09,
+        "closePosition": 0,
+        "averageGapPct": -1.45,
+        "liquidityScore": 99,
+        "valuationScore": 50,
+        "institutionRatio": -11.94
+      },
+      "features": {
+        "changePct": -0.333,
+        "intradayPct": -0.63625,
+        "closePosition": -1,
+        "averageGapPct": -0.09666666666666666,
+        "liquidityScore": 0.98,
+        "valuationScore": 0,
+        "institutionRatio": -0.6633333333333333,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6834",
+      "rank": 782,
+      "sourceDate": "2026-12-24",
+      "code": "6834",
+      "name": "天二科技",
+      "market": "上市",
+      "close": 92.2,
+      "score": 23.3,
       "prediction": {
         "direction": "跌",
         "probability": 9,
-        "learningAdjustment": -0.1
+        "learningAdjustment": -1.9
       },
       "metrics": {
-        "changePct": -9.81,
-        "intradayPct": -8.1,
-        "closePosition": 2,
-        "averageGapPct": -20.29,
+        "changePct": -4.65,
+        "intradayPct": -7.62,
+        "closePosition": 8,
+        "averageGapPct": -5.4,
         "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": -0.465,
+        "intradayPct": -0.9525,
+        "closePosition": -0.84,
+        "averageGapPct": -0.36000000000000004,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0.11750000000000005
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:7730",
+      "rank": 783,
+      "sourceDate": "2026-12-24",
+      "code": "7730",
+      "name": "暉盛-創",
+      "market": "上市",
+      "close": 155.5,
+      "score": 23.2,
+      "prediction": {
+        "direction": "跌",
+        "probability": 14.4,
+        "learningAdjustment": 1.8
+      },
+      "metrics": {
+        "changePct": -2.81,
+        "intradayPct": -3.72,
+        "closePosition": 0,
+        "averageGapPct": -2.25,
+        "liquidityScore": 31,
+        "valuationScore": 28,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": -0.281,
+        "intradayPct": -0.465,
+        "closePosition": -1,
+        "averageGapPct": -0.15,
+        "liquidityScore": -0.38,
+        "valuationScore": -0.44,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0.6164999999999999,
+        "pbRisk": 0.245
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:7823",
+      "rank": 784,
+      "sourceDate": "2026-12-24",
+      "code": "7823",
+      "name": "奧義賽博-KY創",
+      "market": "上市",
+      "close": 146,
+      "score": 22.7,
+      "prediction": {
+        "direction": "跌",
+        "probability": 5.2,
+        "learningAdjustment": -5.8
+      },
+      "metrics": {
+        "changePct": 9.77,
+        "intradayPct": 0,
+        "closePosition": 50,
+        "averageGapPct": 59.41,
+        "liquidityScore": 83,
         "valuationScore": 30,
         "institutionRatio": null
       },
       "features": {
-        "changePct": -0.9810000000000001,
-        "intradayPct": -1,
-        "closePosition": -0.96,
-        "averageGapPct": -1,
-        "liquidityScore": 1,
+        "changePct": 0.977,
+        "intradayPct": 0,
+        "closePosition": 0,
+        "averageGapPct": 1,
+        "liquidityScore": 0.66,
         "valuationScore": -0.4,
         "institutionRatio": 0,
-        "overheat": 0,
+        "overheat": 0.6283333333333333,
         "peRisk": 0,
-        "pbRisk": 0.7424999999999999
+        "pbRisk": 0.93875
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:6426",
-      "rank": 821,
+      "id": "2026-12-24:6140",
+      "rank": 785,
       "sourceDate": "2026-12-24",
-      "code": "6426",
-      "name": "統新",
-      "market": "上市",
-      "close": 240.5,
-      "score": 18.4,
+      "code": "6140",
+      "name": "訊達",
+      "market": "上櫃",
+      "close": 32,
+      "score": 22.6,
       "prediction": {
         "direction": "跌",
-        "probability": 9.3,
-        "learningAdjustment": 0.2
+        "probability": 10.3,
+        "learningAdjustment": -0.6
+      },
+      "metrics": {
+        "changePct": -8.44,
+        "intradayPct": -10.74,
+        "closePosition": 11,
+        "averageGapPct": -4.9,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": -13.94
+      },
+      "features": {
+        "changePct": -0.844,
+        "intradayPct": -1,
+        "closePosition": -0.78,
+        "averageGapPct": -0.3266666666666667,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": -0.7744444444444444,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:7714",
+      "rank": 786,
+      "sourceDate": "2026-12-24",
+      "code": "7714",
+      "name": "創泓科技",
+      "market": "上櫃",
+      "close": 245,
+      "score": 22.6,
+      "prediction": {
+        "direction": "跌",
+        "probability": 12.4,
+        "learningAdjustment": 0.8
       },
       "metrics": {
         "changePct": -9.93,
-        "intradayPct": -10.26,
+        "intradayPct": -9.93,
         "closePosition": 0,
-        "averageGapPct": -5.5,
+        "averageGapPct": -6.81,
         "liquidityScore": 100,
-        "valuationScore": 8,
-        "institutionRatio": null
+        "valuationScore": 50,
+        "institutionRatio": 0.83
       },
       "features": {
         "changePct": -0.993,
         "intradayPct": -1,
         "closePosition": -1,
-        "averageGapPct": -0.36666666666666664,
+        "averageGapPct": -0.45399999999999996,
         "liquidityScore": 1,
-        "valuationScore": -0.84,
-        "institutionRatio": 0,
+        "valuationScore": 0,
+        "institutionRatio": 0.04611111111111111,
         "overheat": 0,
-        "peRisk": 0.1701666666666667,
-        "pbRisk": 0.57375
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6830",
-      "rank": 822,
-      "sourceDate": "2026-12-24",
-      "code": "6830",
-      "name": "汎銓",
-      "market": "上市",
-      "close": 292,
-      "score": 18.4,
-      "prediction": {
-        "direction": "跌",
-        "probability": 8.9,
-        "learningAdjustment": -0.1
-      },
-      "metrics": {
-        "changePct": -9.74,
-        "intradayPct": -9.6,
-        "closePosition": 1,
-        "averageGapPct": -15.68,
-        "liquidityScore": 100,
-        "valuationScore": 28,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.974,
-        "intradayPct": -1,
-        "closePosition": -0.98,
-        "averageGapPct": -1,
-        "liquidityScore": 1,
-        "valuationScore": -0.44,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 1,
-        "pbRisk": 0.04125000000000001
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:6168",
-      "rank": 823,
-      "sourceDate": "2026-12-24",
-      "code": "6168",
-      "name": "宏齊",
-      "market": "上市",
-      "close": 21.9,
-      "score": 17.7,
-      "prediction": {
-        "direction": "跌",
-        "probability": 10.4,
-        "learningAdjustment": 1.4
-      },
-      "metrics": {
-        "changePct": -4.99,
-        "intradayPct": -5.6,
-        "closePosition": 0,
-        "averageGapPct": -6.37,
-        "liquidityScore": 53,
-        "valuationScore": 46,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.499,
-        "intradayPct": -0.7,
-        "closePosition": -1,
-        "averageGapPct": -0.4246666666666667,
-        "liquidityScore": 0.06,
-        "valuationScore": -0.08,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.5573333333333333,
+        "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:1809",
-      "rank": 824,
+      "id": "2026-12-24:6218",
+      "rank": 787,
       "sourceDate": "2026-12-24",
-      "code": "1809",
-      "name": "中釉",
-      "market": "上市",
-      "close": 27.2,
-      "score": 17.6,
+      "code": "6218",
+      "name": "豪勉",
+      "market": "上櫃",
+      "close": 30.15,
+      "score": 22.5,
       "prediction": {
         "direction": "跌",
-        "probability": 10.5,
-        "learningAdjustment": 1.5
+        "probability": 11.2,
+        "learningAdjustment": 0.1
       },
       "metrics": {
-        "changePct": -6.85,
-        "intradayPct": -6.85,
-        "closePosition": 0,
-        "averageGapPct": -11.97,
-        "liquidityScore": 54,
-        "valuationScore": 46,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.6849999999999999,
-        "intradayPct": -0.85625,
-        "closePosition": -1,
-        "averageGapPct": -0.798,
-        "liquidityScore": 0.08,
-        "valuationScore": -0.08,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 1,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:4956",
-      "rank": 825,
-      "sourceDate": "2026-12-24",
-      "code": "4956",
-      "name": "光鋐",
-      "market": "上市",
-      "close": 24.7,
-      "score": 17.4,
-      "prediction": {
-        "direction": "跌",
-        "probability": 12.4,
-        "learningAdjustment": 2.9
-      },
-      "metrics": {
-        "changePct": -6.44,
-        "intradayPct": -6.08,
-        "closePosition": 0,
-        "averageGapPct": -9.62,
-        "liquidityScore": 35,
-        "valuationScore": 46,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.644,
-        "intradayPct": -0.76,
-        "closePosition": -1,
-        "averageGapPct": -0.6413333333333333,
-        "liquidityScore": -0.3,
-        "valuationScore": -0.08,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.5293333333333334,
-        "pbRisk": 0
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:8996",
-      "rank": 826,
-      "sourceDate": "2026-12-24",
-      "code": "8996",
-      "name": "高力",
-      "market": "上市",
-      "close": 1135,
-      "score": 17.3,
-      "prediction": {
-        "direction": "跌",
-        "probability": 8,
-        "learningAdjustment": -0.5
-      },
-      "metrics": {
-        "changePct": -9.92,
-        "intradayPct": -8.84,
-        "closePosition": 0,
-        "averageGapPct": -7.63,
-        "liquidityScore": 100,
-        "valuationScore": 8,
-        "institutionRatio": null
-      },
-      "features": {
-        "changePct": -0.992,
-        "intradayPct": -1,
-        "closePosition": -1,
-        "averageGapPct": -0.5086666666666667,
-        "liquidityScore": 1,
-        "valuationScore": -0.84,
-        "institutionRatio": 0,
-        "overheat": 0,
-        "peRisk": 0.48299999999999993,
-        "pbRisk": 1
-      },
-      "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
-    },
-    {
-      "id": "2026-12-24:3653",
-      "rank": 827,
-      "sourceDate": "2026-12-24",
-      "code": "3653",
-      "name": "健策",
-      "market": "上市",
-      "close": 4480,
-      "score": 17.1,
-      "prediction": {
-        "direction": "跌",
-        "probability": 7.5,
-        "learningAdjustment": -0.9
-      },
-      "metrics": {
-        "changePct": -9.4,
-        "intradayPct": -7.15,
+        "changePct": -2.27,
+        "intradayPct": -4.74,
         "closePosition": 3,
-        "averageGapPct": -10.73,
-        "liquidityScore": 100,
-        "valuationScore": 8,
-        "institutionRatio": null
+        "averageGapPct": -1.47,
+        "liquidityScore": 56,
+        "valuationScore": 50,
+        "institutionRatio": -29.66
       },
       "features": {
-        "changePct": -0.9400000000000001,
-        "intradayPct": -0.89375,
+        "changePct": -0.227,
+        "intradayPct": -0.5925,
         "closePosition": -0.94,
-        "averageGapPct": -0.7153333333333334,
-        "liquidityScore": 1,
-        "valuationScore": -0.84,
-        "institutionRatio": 0,
+        "averageGapPct": -0.098,
+        "liquidityScore": 0.12,
+        "valuationScore": 0,
+        "institutionRatio": -1,
         "overheat": 0,
-        "peRisk": 0.7844999999999999,
-        "pbRisk": 1
+        "peRisk": 0,
+        "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
-      "id": "2026-12-24:3443",
-      "rank": 828,
+      "id": "2026-12-24:6697",
+      "rank": 788,
       "sourceDate": "2026-12-24",
-      "code": "3443",
-      "name": "創意",
-      "market": "上市",
-      "close": 6030,
-      "score": 16.9,
+      "code": "6697",
+      "name": "東捷資訊",
+      "market": "上櫃",
+      "close": 71.1,
+      "score": 22.2,
       "prediction": {
         "direction": "跌",
-        "probability": 7.5,
-        "learningAdjustment": -0.8
+        "probability": 12.1,
+        "learningAdjustment": 0.8
       },
       "metrics": {
         "changePct": -10,
-        "intradayPct": -10,
+        "intradayPct": -12.87,
         "closePosition": 0,
-        "averageGapPct": -6.55,
+        "averageGapPct": -7.81,
         "liquidityScore": 100,
-        "valuationScore": 8,
-        "institutionRatio": null
+        "valuationScore": 50,
+        "institutionRatio": -2.03
       },
       "features": {
         "changePct": -1,
         "intradayPct": -1,
         "closePosition": -1,
-        "averageGapPct": -0.43666666666666665,
+        "averageGapPct": -0.5206666666666666,
         "liquidityScore": 1,
-        "valuationScore": -0.84,
-        "institutionRatio": 0,
+        "valuationScore": 0,
+        "institutionRatio": -0.11277777777777777,
         "overheat": 0,
-        "peRisk": 1,
-        "pbRisk": 1
+        "peRisk": 0,
+        "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:3055",
+      "rank": 789,
+      "sourceDate": "2026-12-24",
+      "code": "3055",
+      "name": "蔚華科",
+      "market": "上市",
+      "close": 98.3,
+      "score": 22,
+      "prediction": {
+        "direction": "跌",
+        "probability": 8.7,
+        "learningAdjustment": -1.7
+      },
+      "metrics": {
+        "changePct": -2.67,
+        "intradayPct": -4.1,
+        "closePosition": 5,
+        "averageGapPct": -14.97,
+        "liquidityScore": 94,
+        "valuationScore": 30,
+        "institutionRatio": null
+      },
+      "features": {
+        "changePct": -0.267,
+        "intradayPct": -0.5125,
+        "closePosition": -0.9,
+        "averageGapPct": -0.998,
+        "liquidityScore": 0.88,
+        "valuationScore": -0.4,
+        "institutionRatio": 0,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0.31875
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6584",
+      "rank": 790,
+      "sourceDate": "2026-12-24",
+      "code": "6584",
+      "name": "南俊國際",
+      "market": "上櫃",
+      "close": 286,
+      "score": 22,
+      "prediction": {
+        "direction": "跌",
+        "probability": 8.4,
+        "learningAdjustment": -1.9
+      },
+      "metrics": {
+        "changePct": -3.38,
+        "intradayPct": -7.74,
+        "closePosition": 0,
+        "averageGapPct": -5.37,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": 0.56
+      },
+      "features": {
+        "changePct": -0.33799999999999997,
+        "intradayPct": -0.9675,
+        "closePosition": -1,
+        "averageGapPct": -0.358,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": 0.031111111111111114,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:5403",
+      "rank": 791,
+      "sourceDate": "2026-12-24",
+      "code": "5403",
+      "name": "中菲",
+      "market": "上櫃",
+      "close": 101,
+      "score": 21.9,
+      "prediction": {
+        "direction": "跌",
+        "probability": 10.5,
+        "learningAdjustment": -0.1
+      },
+      "metrics": {
+        "changePct": -7.34,
+        "intradayPct": -7.34,
+        "closePosition": 0,
+        "averageGapPct": -3.83,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": -0.03
+      },
+      "features": {
+        "changePct": -0.734,
+        "intradayPct": -0.9175,
+        "closePosition": -1,
+        "averageGapPct": -0.25533333333333336,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": -0.0016666666666666666,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:8054",
+      "rank": 792,
+      "sourceDate": "2026-12-24",
+      "code": "8054",
+      "name": "安國",
+      "market": "上櫃",
+      "close": 58.4,
+      "score": 21.8,
+      "prediction": {
+        "direction": "跌",
+        "probability": 9.2,
+        "learningAdjustment": -1.2
+      },
+      "metrics": {
+        "changePct": -2.34,
+        "intradayPct": -5.04,
+        "closePosition": 0,
+        "averageGapPct": -1.52,
+        "liquidityScore": 81,
+        "valuationScore": 50,
+        "institutionRatio": -37.51
+      },
+      "features": {
+        "changePct": -0.23399999999999999,
+        "intradayPct": -0.63,
+        "closePosition": -1,
+        "averageGapPct": -0.10133333333333333,
+        "liquidityScore": 0.62,
+        "valuationScore": 0,
+        "institutionRatio": -1,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:8089",
+      "rank": 793,
+      "sourceDate": "2026-12-24",
+      "code": "8089",
+      "name": "康全電訊",
+      "market": "上櫃",
+      "close": 22.9,
+      "score": 21.6,
+      "prediction": {
+        "direction": "跌",
+        "probability": 11.2,
+        "learningAdjustment": 0.5
+      },
+      "metrics": {
+        "changePct": -4.18,
+        "intradayPct": -7.29,
+        "closePosition": 5,
+        "averageGapPct": -2.22,
+        "liquidityScore": 56,
+        "valuationScore": 50,
+        "institutionRatio": -10.46
+      },
+      "features": {
+        "changePct": -0.418,
+        "intradayPct": -0.91125,
+        "closePosition": -0.9,
+        "averageGapPct": -0.14800000000000002,
+        "liquidityScore": 0.12,
+        "valuationScore": 0,
+        "institutionRatio": -0.5811111111111111,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:6910",
+      "rank": 794,
+      "sourceDate": "2026-12-24",
+      "code": "6910",
+      "name": "德鴻",
+      "market": "上櫃",
+      "close": 28.1,
+      "score": 20.9,
+      "prediction": {
+        "direction": "跌",
+        "probability": 11.2,
+        "learningAdjustment": 0.7
+      },
+      "metrics": {
+        "changePct": -9.94,
+        "intradayPct": -10.79,
+        "closePosition": 0,
+        "averageGapPct": -11.41,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": -3.15
+      },
+      "features": {
+        "changePct": -0.994,
+        "intradayPct": -1,
+        "closePosition": -1,
+        "averageGapPct": -0.7606666666666667,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": -0.175,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:7801",
+      "rank": 795,
+      "sourceDate": "2026-12-24",
+      "code": "7801",
+      "name": "華芸科技",
+      "market": "上櫃",
+      "close": 76,
+      "score": 20.7,
+      "prediction": {
+        "direction": "跌",
+        "probability": 13,
+        "learningAdjustment": 2
+      },
+      "metrics": {
+        "changePct": -13.73,
+        "intradayPct": -10.59,
+        "closePosition": 0,
+        "averageGapPct": -5,
+        "liquidityScore": 79,
+        "valuationScore": 50,
+        "institutionRatio": -0.82
+      },
+      "features": {
+        "changePct": -1,
+        "intradayPct": -1,
+        "closePosition": -1,
+        "averageGapPct": -0.3333333333333333,
+        "liquidityScore": 0.58,
+        "valuationScore": 0,
+        "institutionRatio": -0.04555555555555555,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
+    },
+    {
+      "id": "2026-12-24:7767",
+      "rank": 796,
+      "sourceDate": "2026-12-24",
+      "code": "7767",
+      "name": "仁大資訊",
+      "market": "上櫃",
+      "close": 86.4,
+      "score": 20.5,
+      "prediction": {
+        "direction": "跌",
+        "probability": 10.9,
+        "learningAdjustment": 0.7
+      },
+      "metrics": {
+        "changePct": -10,
+        "intradayPct": -12.02,
+        "closePosition": 0,
+        "averageGapPct": -6.62,
+        "liquidityScore": 100,
+        "valuationScore": 50,
+        "institutionRatio": -7.81
+      },
+      "features": {
+        "changePct": -1,
+        "intradayPct": -1,
+        "closePosition": -1,
+        "averageGapPct": -0.44133333333333336,
+        "liquidityScore": 1,
+        "valuationScore": 0,
+        "institutionRatio": -0.4338888888888889,
+        "overheat": 0,
+        "peRisk": 0,
+        "pbRisk": 0
+      },
+      "evaluated": false,
+      "createdAt": "2026-12-25T15:51:37.223Z"
     },
     {
       "id": "2026-12-24:4747",
-      "rank": 829,
+      "rank": 797,
       "sourceDate": "2026-12-24",
       "code": "4747",
       "name": "強生*",
@@ -31107,8 +31107,8 @@
       "score": 14.9,
       "prediction": {
         "direction": "跌",
-        "probability": 7,
-        "learningAdjustment": -0.5
+        "probability": 7.6,
+        "learningAdjustment": 0
       },
       "metrics": {
         "changePct": -4.44,
@@ -31116,7 +31116,7 @@
         "closePosition": 4,
         "averageGapPct": -6.93,
         "liquidityScore": 61,
-        "valuationScore": 58,
+        "valuationScore": 50,
         "institutionRatio": -17.97
       },
       "features": {
@@ -31125,14 +31125,14 @@
         "closePosition": -0.92,
         "averageGapPct": -0.46199999999999997,
         "liquidityScore": 0.22,
-        "valuationScore": 0.16,
+        "valuationScore": 0,
         "institutionRatio": -0.9983333333333333,
         "overheat": 0,
-        "peRisk": 0.663,
+        "peRisk": 0,
         "pbRisk": 0
       },
       "evaluated": false,
-      "createdAt": "2026-12-24T15:47:20.154Z"
+      "createdAt": "2026-12-25T15:51:37.223Z"
     }
   ],
   "history": [
